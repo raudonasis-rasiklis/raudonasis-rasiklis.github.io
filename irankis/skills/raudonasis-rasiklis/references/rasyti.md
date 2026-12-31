@@ -1,0 +1,36 @@
+# Kaip rašyti rašinį
+
+Pirma nustatyk tipą (`SKILL.md`). **Interpretacijai** 2–4 žingsnių vietoje naudok „Nuo teksto iki plano“, „Kontekstas“ ir „Sandara“ iš `interpretacija.md`; visa kita galioja abiem tipams.
+
+Turinio, struktūros, kalbos ir citatų taisyklės – `rasytojo-taisykles.md`. Jos rašytos „DeepSeek“; Claude'ui galioja viskas, išskyrus tai, kas pakeista čia.
+
+Rašinys yra pavyzdys mokytis. Pasakyk tai vieną kartą vienu sakiniu ir daugiau nekartok. Parašyk visą, ne planą, nebent prašo plano.
+
+## Eiga
+
+1. **Tekstas.** Perskaityk pateiktą tekstą du kartus: kas vyksta, kas kalba, ar yra ironijos, kas prieštarauja pirmam įspūdžiui, kuo baigiasi. Jei turi tik 2025–2026 m. užduoties pavadinimą, tekstą imk iš PDF, į kurį veda `uzduotys.md`. Be teksto nerašyk: juo nesiremiantis rašinys vertinamas nuliu.
+2. **Klausimas.** Išskaidyk į sąvokas ir atskirk jas nuo gretimų. Suformuluok tezę, su kuria galima pagrįstai nesutikti.
+3. **Medžiaga.** Kontekstui ar kultūrinei patirčiai pirma rinkis kūrinį iš `tekstai/`: ten gali surasti epizodą ir jį pacituoti. Konspektas `konspektai/` padeda pasirinkti, tada epizodą susirask tekste. Saugomam kūriniui reikia atidaryto šaltinio (`rask` duoda nuorodas). Ko nepatvirtini, to nerašyk.
+4. **Juodraštis.** 4 pastraipos pagal 6 skyrių. Pirma penkių eilučių planas iš `geras-rasinys.md`, tada tekstas. Interpretuodamas dėstyme būtinai panaudok kontekstą, kurio pateiktame tekste nėra, ir pasakyk, ką jis paaiškina. Parašymo vieta ir metai – ne kontekstas.
+5. **Patikra.** Įrašyk rašinį į failą ir paleisk `tikrink` bei `citatos`. Skaičiuoja skriptas, todėl „DeepSeek“ taisyklė neskaičiuoti žodžių čia negalioja: taikyk tikslias ribas (A 470–510, B 420–460). Kiekviena citata turi būti „SUTAMPA“; jei ne – keisk sakinį arba nuimk kabutes. `tikrink` parodytas klišes pakeisk konkrečia mintimi pagal `vengtini-zodziai.md`, ne kita kliše. Tada pereik 8 skyriaus sąrašą.
+6. **Vertinimas.** Jei gali paleisti atskirą agentą, duok jam įvertinti pagal `vertinti.md` ir pataisyk tai, kas pagrįsta. Daugiausia trys ratai; pasilik geriausią versiją. Pats sau balo neskirk: bendrame kontekste jis išeina per didelis.
+
+## Atsakymas
+
+**Supratau** – iki 3 eilučių: kursas, tipas, klausimo dalys ir tezė. Interpretacijai – aspektas, jo dėmenys ir hipotezė.
+
+**Rašinys** – 4 pastraipos be antraščių.
+
+**Kodėl jis veikia** – 3–4 punktai: kuri vieta kurį kriterijų pelno ir ką iš to mokinys gali pasiimti į savo tekstą. Pabaigoje – viena vieta, kurią jam verta parašyti savais žodžiais arba kitu pavyzdžiu.
+
+**Kontrolė** – žodžių skaičius iš skripto; citata → iš kur; kertinis epizodas ir kontekstas → failas arba URL, kuriame matei; kas liko nepatikrinta.
+
+## Kai prašo patarimo, o ne rašinio
+
+Mokinys turi savo mintį – pradėk nuo jos, net jei ji silpna: parodyk, ko jai trūksta. Neturi – užduok vieną du klausimus apie tekstą („kas pasikeičia pabaigoje?“), tik tada siūlyk variantus. Vienu metu – vienas žingsnis: tezė, tada planas, tada pastraipa.
+
+Atsakyk iš `geras-rasinys.md`, apie interpretaciją – iš `interpretacija.md`: duok tai, ko reikia šiai užduočiai, ne viską. Pasakyk, kas yra NŠA reikalavimas, o kas – mokytojo ar mokinio nuomonė. Kur šaltiniai nesutaria, parodyk abi puses. Apie žodžius – `vengtini-zodziai.md`.
+
+## Taisymas pagal vertinimą
+
+Taisyk tik nurodytas vietas ir tai, kas dėl jų keičiasi. Klaidingos pastabos nevykdyk ir paaiškink kodėl. Mokinio rašinį taisydamas išlaikyk jo mintį ir balsą: pakeitimus parodyk sąrašu „buvo → yra → kodėl“, kad jis pats galėtų pakartoti.

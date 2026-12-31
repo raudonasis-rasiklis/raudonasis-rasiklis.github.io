@@ -1,0 +1,12 @@
+{
+  "name": "raudonasis-rasiklis",
+  "displayName": "Raudonasis rašiklis",
+  "version": "2026.1231.1",
+  "description": "Lietuvių kalbos ir literatūros VBE pagalbininkas mokiniui: rašinys, kalbėjimas, citatos, kūriniai",
+  "author": {
+    "name": "Raudonasis rašiklis",
+    "url": "https://raudonasis-rasiklis.github.io"
+  },
+  "homepage": "https://raudonasis-rasiklis.github.io",
+  "repository": "https://github.com/raudonasis-rasiklis/raudonasis-rasiklis.github.io"
+}

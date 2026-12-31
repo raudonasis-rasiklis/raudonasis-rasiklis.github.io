@@ -1,0 +1,14 @@
+{
+  "name": "raudonasis-rasiklis",
+  "description": "Lietuvių kalbos ir literatūros VBE pagalbininkas mokiniui: rašinys, kalbėjimas, citatos, kūriniai",
+  "owner": {
+    "name": "Raudonasis rašiklis"
+  },
+  "plugins": [
+    {
+      "name": "raudonasis-rasiklis",
+      "source": "./irankis",
+      "description": "Lietuvių kalbos ir literatūros VBE pagalbininkas mokiniui: rašinys, kalbėjimas, citatos, kūriniai"
+    }
+  ]
+}

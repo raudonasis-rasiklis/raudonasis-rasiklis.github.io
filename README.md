@@ -5,7 +5,7 @@
 ### ➜ [ATSISIŲSTI raudonasis-rasiklis.zip](https://github.com/raudonasis-rasiklis/raudonasis-rasiklis.github.io/raw/main/ATSISIUSTI/raudonasis-rasiklis.zip)
 
 Paspausk ir failas atsisiųs iškart. „GitHub“ paskyros nereikia. Žalio mygtuko „Code“ nespausk: jis atsiunčia visą repozitoriją, o ne įrankį.
-Kaip įdiegti: **[ATSISIUSTI/](ATSISIUSTI/)**.
+Kaip įdiegti ir kaip padaryti, kad **atsinaujintų pats**: **[ATSISIUSTI/](ATSISIUSTI/)**.
 
 ## Kas čia dar yra
 
@@ -16,7 +16,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[zinios/](zinios/)** – 2002–2026 m. egzaminų užduotys ir nuorodos
 - **[konspektai/](konspektai/)** – mūsų pačių konspektai
 - **[data/](data/)** – tas pats JSON ir CSV formatu
-- **[ATSISIUSTI/](ATSISIUSTI/)** – „Raudonasis rašiklis“, Claude įrankis: įvertina tavo rašinį, parašo pavyzdinį, patikrina citatas, randa kūrinius
+- **[ATSISIUSTI/](ATSISIUSTI/)** – „Raudonasis rašiklis“, Claude įrankis: įvertina tavo rašinį ir paaiškina klaidas, treniruoja kalbėjimo dalį, parašo pavyzdinį, patikrina citatas, randa kūrinius
 - **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
 
 Kol kas (2026-12-31): 129 programos įrašų, iš jų 103 su bent viena nuoroda skaityti, žiūrėti ar klausytis. Prie kiekvieno yra nuoroda į patikimą šaltinį apie autorių. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.

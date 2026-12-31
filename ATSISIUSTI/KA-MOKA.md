@@ -1,8 +1,9 @@
 # Claude skill: Raudonasis rašiklis
 
-Pagalbininkas lietuvių kalbos ir literatūros VBE, A ir B kursui. Ką moka:
+Pagalbininkas mokiniui, besiruošiančiam lietuvių kalbos ir literatūros VBE, A ir B kursui. Jis skirtas mokytis, ne mokytojui darbams tikrinti. Ką moka:
 
-- **Įvertinti tavo rašinį** pagal 2026 m. NŠA kriterijus: balas iš 70, kiekviena klaida su citata ir ką taisyti pirmiausia.
+- **Įvertinti tavo rašinį** pagal 2026 m. NŠA kriterijus: balas iš 70, kiekviena klaida su citata ir taisykle, ką taisyti pirmiausia ir trumpa užduotis iš tavo paties sakinių.
+- **Treniruoti kalbėjimo dalį** (30 taškų iš 100): tekstas, monologas, klausimai po vieną, balas pagal NŠA kriterijus. Tarties ir intonacijos nevertina.
 - **Parašyti pavyzdinį rašinį**: interpretaciją arba probleminį klausimą, kurį pasirinksi. Interpretacija turi atskirą vadovą: hipotezė, dėmenys, kontekstas, vertinimas.
 - **Patarti, kaip rašyti gerai**: planas, pastraipa, tikrinimo eilė, ko vengti ir kodėl. Prie patarimo nurodyta, ar tai NŠA reikalavimas, ar mokytojo nuomonė.
 - **Patikrinti citatas** žodis po žodžio ir suskaičiuoti žodžius.
@@ -19,6 +20,8 @@ Rašyk paprastai, prie užduoties nurodydamas A arba B:
 > Parašyk pavyzdinį rašinį. A kursas, probleminis klausimas „…“. Tekstas: …
 
 > Noriu rašyti interpretaciją. A kursas. Padėk rasti hipotezę ir kontekstą. Tekstas: …
+
+> Patreniruokime kalbėjimo dalį. A kursas, tema – dirbtinis intelektas mokykloje.
 
 > Kas privaloma B kursui?
 

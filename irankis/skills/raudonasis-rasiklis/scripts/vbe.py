@@ -146,7 +146,7 @@ SPASTAI = [
     ("rš", r"\b[IVX\d]+-(?:os|as|o|ą|oje|ame|ų)\b", "II pusės, XX a."),
     ("v", r"(?i:\b(?:anot|pasak|kaip (?:rašo|teigia|sako)))[^.:„]{1,50}:\s*„", "po „anot“ dvitaškio nereikia"),
     ("v", r", (?:tačiau|taip pat),", "„tačiau“, „taip pat“ kaip įterpiniai neskiriami"),
-    ("v", r"(?<![,;:–(„])(?<!\b[Ii]r)(?<!\bar)(?<!\bbet)(?<!\btik)(?<!\bnet)(?<!\bo)(?<!\bį)(?<!\bsu)(?<!\bbe)(?<!\bper)(?<!\bapie)(?<!\biš)(?<!\bprie)(?<!\bdėl)(?<!\bant)(?<!\bpo)(?<!\bnuo)(?<!\buž)(?<!\bpro)(?<!\btaip)(?<!\bvien)(?<!\bypač)(?<!\bnebent)(?<=\w)\s(?:kad|jog|nes|kuris|kuri|kurie|kurios|kurio|kurią|kurį|kuriame|kurioje|jei|jeigu|nors)\b", "ar nereikia kablelio prieš šalutinį sakinį?"),
+    ("v", r"(?<![,;:–(„])(?<!\b[Kk]ai)(?<!\b[Ii]r)(?<!\bar)(?<!\bbet)(?<!\btik)(?<!\bnet)(?<!\bo)(?<!\bį)(?<!\bsu)(?<!\bbe)(?<!\bper)(?<!\bapie)(?<!\biš)(?<!\bprie)(?<!\bdėl)(?<!\bant)(?<!\bpo)(?<!\bnuo)(?<!\buž)(?<!\bpro)(?<!\btaip)(?<!\bvien)(?<!\bypač)(?<!\bnebent)(?<=\w)\s(?:kad|jog|nes|kuris|kuri|kurie|kurios|kurio|kurią|kurį|kuriame|kurioje|jei|jeigu|nors)\b", "ar nereikia kablelio prieš šalutinį sakinį?"),
     ("v", r"\.“\.", "du taškai"),
     ("v", r"[^:.!?…] „[^“]*\.“", "įpintos citatos viduje taško nereikia"),
 ]
@@ -223,11 +223,11 @@ def tikrink(a):
     if not rasta:
         print("  nerasta")
     print("\nPADALYVIAI IR PUSDALYVIAI: ar to paties veikėjo -dam-, kito -ant/-int?")
-    for m in re.finditer(r"\b\w{2,}(?:ant|int|iant|antis|intis|damas|dama|dami|damos|damasis|damiesi)\b", kalba):
+    for m in re.finditer(r"\b\w{2,}(?:ant|int|iant|antis|damas|dama|dami|damos|damasis|damiesi)\b", kalba):
         print(f"  {aplink(kalba, m)}")
     print("\nNEIGINIAI: ar papildinys kilmininko linksnio?")
     neig = []
-    for m in re.finditer(r"\b(?:ne|nė)(?!t\b|gu\b|bent\b|s\b|i\b)[a-ząčęėįšųūž]{3,}(?:\s+[^\s.;:!?]+){0,4}", kalba):
+    for m in re.finditer(r"\b(?:ne|nė)(?!t\b|tgi\b|gu\b|bent\b|s\b|i\b|vilt|rim|laim|igiam|paisant\b)[a-ząčęėįšųūž]{3,}(?:\s+[^\s.;:!?]+){0,4}", kalba):
         neig.append(re.sub(r"\s+", " ", m.group()))
     # rodomi tik tie, prie kurių yra galininką primenanti galūnė
     neig = [x for x in neig if re.search(r"(?<!\bį)(?<!\bper)(?<!\bapie)(?<!\bpro)(?<!\bprieš) \w+(?:ą|ę|į|us|es)\b", x)]
@@ -235,6 +235,8 @@ def tikrink(a):
     print("\nAPIBENDRINIMAI: ar kita rašinio vieta jiems neprieštarauja?")
     for m in re.finditer(APIBENDRINIMAI, re.sub(r"„[^“]*“", lambda x: " " * len(x.group()), txt), re.I):
         if re.search(r"\b(?:ne|nėra)\s$", txt[:m.start()]):
+            continue
+        if m.group().lower() == "tik" and re.search(r"\bką\s$", txt[:m.start()], re.I):   # „ką tik gimęs“
             continue
         print(f"  {aplink(txt, m)}")
 
@@ -437,14 +439,13 @@ def versija(a):
         return
     mano = json.loads(p.read_text(encoding="utf-8"))
     print(f"Raudonasis rašiklis {mano['versija']} ({mano['data']})")
-    # „Claude“ aplinkoje pasiekiamas github.com, bet ne visada kiti adresai, todėl pirma – git žymų sąrašas
-    saltiniai = ((REPO + "/info/refs?service=git-upload-pack", r"refs/tags/v(\d+\.\d+\.\d+)(?=\s)"),
-                 (SVETAINE + "versija.json", r'"versija":\s*"([\d.]+)"'))
+    # „Claude“ aplinkoje github.com dažniausiai pasiekiamas, kiti adresai – ne visada, todėl yra ir atsarginiai
+    saltiniai = (REPO + "/raw/main/ATSISIUSTI/versija.json", REPO + "/blob/main/ATSISIUSTI/versija.json", SVETAINE + "versija.json")
     import urllib.request
-    for url, rx in saltiniai:
+    for url in saltiniai:
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "git/2.40"}), timeout=6) as ats:
-                rasta = re.findall(rx, ats.read(2_000_000).decode("utf-8", "replace"))
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=6) as ats:
+                rasta = re.findall(r'versija\\?"\s*:\s*\\?"(\d+\.\d+\.\d+)', ats.read(2_000_000).decode("utf-8", "replace"))
         except (OSError, ValueError):
             continue
         if rasta:

@@ -38,6 +38,8 @@ Balas yra įvertis, ne NŠA sprendimas. DI parašytą rašinį pateikti kaip sav
 | NŠA paskelbtas A pavyzdys, 12–14 iš 16 | Pirma skyrė 9; pataisius taisykles – 14. Taisyta pagal tą patį rašinį, todėl tai ne nepriklausomas patvirtinimas |
 | B interpretavimas, Maironio „Vakaras“ | 421 žodis, visos 6 citatos tikslios, kontekstas rastas tekstuose. Atskiras Claude vertintojas skyrė 70 iš 70 (ribos 65–70), todėl savo rašinius jis gali vertinti per gerai |
 
+2026-12-31 pridėta kalbėjimo dalis ir užduotys mokiniui. Jos tikrintos tik su kriterijais, su tikru mokiniu dar nebandytos. Skriptas tą dieną paleistas su dar vienu NŠA paskelbtu „aukštesniojo lygio“ rašiniu (725 žodžiai): rasti ir pataisyti keturi klaidingi įspėjimai. Jo balo NŠA neskelbė.
+
 NŠA pavyzdžiai vertinti pagal 2024 m. kriterijus, kurių skalė kiek kitokia. Mokinių B kurso darbais nebandyta.
 
 2026-12-31 vertinimo ir interpretacijos taisyklės papildytos pagal NŠA komentuotus 2025 m. mokinių darbus (2/2/0, 2/1/1, 2/3/0 ir 7/7/2) ir 2026 m. statistiką. Šie darbai panaudoti taisyklėms rašyti, todėl jais tikslumo patikrinti nebegalima. Nauju, nematytu darbu po pakeitimo dar nebandyta.

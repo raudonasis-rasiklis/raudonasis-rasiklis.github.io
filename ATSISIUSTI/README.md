@@ -69,6 +69,7 @@ Daugiau pavyzdžių ir ką jis moka – [KA-MOKA.md](KA-MOKA.md).
 | Įkėlimas nepavyksta | Įkelk patį ZIP, ne išpakuotą aplanką ir ne visą repozitoriją (mygtukas „Code“ atsiunčia ją) |
 | Nėra „Plugins“ ar įkelti neleidžia | Įmonės ar mokyklos paskyroje tai gali būti išjungęs administratorius. Naudok asmeninę |
 | Claude įrankio nenaudoja | Patikrink 3 žingsnį, tada parašyk „naudok Raudonąjį rašiklį“ |
+| Claude sako, kad nėra ryšio su GitHub | Įrankyje yra privalomų kūrinių konspektai ir laisvi jų tekstai, kitus jis pasiima iš GitHub. „Claude“ nustatymuose: Settings → Capabilities → įjunk „Allow network egress“. Mokyklos paskyroje tai daro administratorius |
 | Claude mato du „Raudonuosius rašiklius“ | Įdiegei abiem būdais. Pašalink tą, kurį įkėlei kaip ZIP |
 | Turi senąjį „vbe-literatura“ | Pašalink jį ir įkelk šį. Tai tas pats įrankis nauju pavadinimu |
 

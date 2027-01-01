@@ -1,0 +1,863 @@
+[
+ {
+  "file": "konspektai/achmatova-requiem.md",
+  "autorius": "Ana Achmatova",
+  "kurinys": "Requiem"
+ },
+ {
+  "file": "konspektai/aischilas-prikaltasis-prometejas.md",
+  "autorius": "Aischilas",
+  "kurinys": "Prikaltasis Prometėjas"
+ },
+ {
+  "file": "konspektai/aistis-eilerasciai.md",
+  "autorius": "Jonas Aistis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/aleksijevic-karo-veidas-nemoteriskas.md",
+  "autorius": "Svetlana Aleksijevič",
+  "kurinys": "Karo veidas nemoteriškas"
+ },
+ {
+  "file": "konspektai/aputis-apsakymai.md",
+  "autorius": "Juozas Aputis",
+  "kurinys": "pasirinkti apsakymai"
+ },
+ {
+  "file": "konspektai/atvud-orikse-ir-griezlys.md",
+  "autorius": "Margaret Atvud",
+  "kurinys": "Oriksė ir Griežlys"
+ },
+ {
+  "file": "konspektai/balzakas-sagrenes-oda.md",
+  "autorius": "Onorė de Balzakas",
+  "kurinys": "Šagrenės oda"
+ },
+ {
+  "file": "konspektai/baranauskas-anyksciu-silelis.md",
+  "autorius": "Antanas Baranauskas",
+  "kurinys": "Anykščių šilelis",
+  "tinka_ir": "Anykščių šilelis (ištrauka)"
+ },
+ {
+  "file": "konspektai/beketas-belaukiant-godo.md",
+  "autorius": "Samuelis Beketas",
+  "kurinys": "Belaukiant Godo"
+ },
+ {
+  "file": "konspektai/biblija-istraukos.md",
+  "autorius": "Įvairūs autoriai (nežinomi)",
+  "kurinys": "Biblija (ištraukos)"
+ },
+ {
+  "file": "konspektai/biliunas-apsakymai-liudna-pasaka.md",
+  "autorius": "Jonas Biliūnas",
+  "kurinys": "pasirinkti apsakymai (apysaka)"
+ },
+ {
+  "file": "konspektai/binkis-generaline-repeticija.md",
+  "autorius": "Kazys Binkis",
+  "kurinys": "Generalinė repeticija"
+ },
+ {
+  "file": "konspektai/borchesas-smelio-knyga.md",
+  "autorius": "Chorchė Luisas Borchesas",
+  "kurinys": "Smėlio knyga"
+ },
+ {
+  "file": "konspektai/boruta-baltaragio-malunas.md",
+  "autorius": "Kazys Boruta",
+  "kurinys": "Baltaragio malūnas"
+ },
+ {
+  "file": "konspektai/bradunas-eilerasciai.md",
+  "autorius": "Kazys Bradūnas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/brazdzionis-eilerasciai.md",
+  "autorius": "Bernardas Brazdžionis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/brodskis-eilerasciai.md",
+  "autorius": "Josifas Brodskis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/bronte-vetru-kalnas.md",
+  "autorius": "Emilė Brontė",
+  "kurinys": "Vėtrų kalnas"
+ },
+ {
+  "file": "konspektai/bulgakovas-meistras-ir-margarita.md",
+  "autorius": "Michailas Bulgakovas",
+  "kurinys": "Meistras ir Margarita"
+ },
+ {
+  "file": "konspektai/cechovas-vysniu-sodas.md",
+  "autorius": "Antonas Čechovas",
+  "kurinys": "Vyšnių sodas"
+ },
+ {
+  "file": "konspektai/cepauskaite-eilerasciai.md",
+  "autorius": "Daiva Čepauskaitė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/cerniauskaite-liuce-ciuozia.md",
+  "autorius": "Laura Sintija Černiauskaitė",
+  "kurinys": "Liučė čiuožia"
+ },
+ {
+  "file": "konspektai/dante-dieviskoji-komedija.md",
+  "autorius": "Dantė Aligjeris",
+  "kurinys": "Dieviškoji komedija (ištraukos)"
+ },
+ {
+  "file": "konspektai/dauksa-prakalba.md",
+  "autorius": "Mikalojus Daukša",
+  "kurinys": "Prakalba į malonųjį skaitytoją"
+ },
+ {
+  "file": "konspektai/degutyte-eilerasciai.md",
+  "autorius": "Janina Degutytė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/donelaitis-metai.md",
+  "autorius": "Kristijonas Donelaitis",
+  "kurinys": "Metai",
+  "tinka_ir": "Metai (ištrauka)"
+ },
+ {
+  "file": "konspektai/donskis-ese.md",
+  "autorius": "Leonidas Donskis",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/dostojevskis-nusikaltimas-ir-bausme.md",
+  "autorius": "Fiodoras Dostojevskis",
+  "kurinys": "Nusikaltimas ir bausmė"
+ },
+ {
+  "file": "konspektai/ekas-rozes-vardas.md",
+  "autorius": "Umbertas Ekas",
+  "kurinys": "Rožės vardas"
+ },
+ {
+  "file": "konspektai/eliotas-eilerasciai.md",
+  "autorius": "Tomas Sternsas Eliotas",
+  "kurinys": "pasirinkti eilėraščiai ar poema"
+ },
+ {
+  "file": "konspektai/faulzas-prancuzu-leitenanto-moteris.md",
+  "autorius": "Džonas Faulzas",
+  "kurinys": "Prancūzų leitenanto moteris"
+ },
+ {
+  "file": "konspektai/ficdzeraldas-didysis-getsbis.md",
+  "autorius": "Frensis Skotas Ficdžeraldas",
+  "kurinys": "Didysis Getsbis"
+ },
+ {
+  "file": "konspektai/floberas-ponia-bovari.md",
+  "autorius": "Gustavas Floberas",
+  "kurinys": "Ponia Bovari"
+ },
+ {
+  "file": "konspektai/folkneris-triuksmas-ir-inirsis.md",
+  "autorius": "Viljamas Folkneris",
+  "kurinys": "Triukšmas ir įniršis"
+ },
+ {
+  "file": "konspektai/gavelis-jauno-zmogaus-memuarai.md",
+  "autorius": "Ričardas Gavelis",
+  "kurinys": "Jauno žmogaus memuarai"
+ },
+ {
+  "file": "konspektai/geda-eilerasciai.md",
+  "autorius": "Sigitas Geda",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/gediminas-laiskai.md",
+  "autorius": "Gediminas",
+  "kurinys": "Gedimino laiškai (ištraukos)"
+ },
+ {
+  "file": "konspektai/gete-faustas.md",
+  "autorius": "Johanas Volfgangas Gėtė",
+  "kurinys": "Faustas (ištraukos)"
+ },
+ {
+  "file": "konspektai/gete-jaunojo-verterio-kancios.md",
+  "autorius": "Johanas Volfgangas Gėtė",
+  "kurinys": "Jaunojo Verterio kančios"
+ },
+ {
+  "file": "konspektai/gogolis-revizorius.md",
+  "autorius": "Nikolajus Gogolis",
+  "kurinys": "Revizorius"
+ },
+ {
+  "file": "konspektai/grajauskas-eilerasciai.md",
+  "autorius": "Gintaras Grajauskas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/grajauskas-mergaite-kurios-bijojo-dievas.md",
+  "autorius": "Gintaras Grajauskas",
+  "kurinys": "Mergaitė, kurios bijojo Dievas"
+ },
+ {
+  "file": "konspektai/granauskas-apsakymai.md",
+  "autorius": "Romualdas Granauskas",
+  "kurinys": "pasirinkti apsakymai"
+ },
+ {
+  "file": "konspektai/granauskas-jaucio-aukojimas.md",
+  "autorius": "Romualdas Granauskas",
+  "kurinys": "Jaučio aukojimas"
+ },
+ {
+  "file": "konspektai/grasas-skardinis-bugnelis.md",
+  "autorius": "Giunteris Grasas",
+  "kurinys": "Skardinis būgnelis"
+ },
+ {
+  "file": "konspektai/grinkeviciute-lietuviai-prie-laptevu-juros.md",
+  "autorius": "Dalia Grinkevičiūtė",
+  "kurinys": "Lietuviai prie Laptevų jūros (ištraukos)"
+ },
+ {
+  "file": "konspektai/grusas-herkus-mantas.md",
+  "autorius": "Juozas Grušas",
+  "kurinys": "Herkus Mantas"
+ },
+ {
+  "file": "konspektai/gutauskas-vilko-dantu-karoliai.md",
+  "autorius": "Leonardas Gutauskas",
+  "kurinys": "Vilko dantų karoliai"
+ },
+ {
+  "file": "konspektai/hemingvejus-atsisveikinimas-su-ginklais.md",
+  "autorius": "Ernestas Hemingvėjus",
+  "kurinys": "Atsisveikinimas su ginklais"
+ },
+ {
+  "file": "konspektai/hemingvejus-senis-ir-jura.md",
+  "autorius": "Ernestas Hemingvėjus",
+  "kurinys": "Senis ir jūra"
+ },
+ {
+  "file": "konspektai/hese-stepiu-vilkas.md",
+  "autorius": "Hermanas Hesė",
+  "kurinys": "Stepių vilkas"
+ },
+ {
+  "file": "konspektai/homeras-iliada.md",
+  "autorius": "Homeras",
+  "kurinys": "Iliada (ištraukos)"
+ },
+ {
+  "file": "konspektai/homeras-odiseja.md",
+  "autorius": "Homeras",
+  "kurinys": "Odisėja (ištraukos)"
+ },
+ {
+  "file": "konspektai/hrabalas-pernelyg-triuksminga-vienatve.md",
+  "autorius": "Bohumilas Hrabalas",
+  "kurinys": "pasirinkti apsakymai arba apysaka"
+ },
+ {
+  "file": "konspektai/ibsenas-leliu-namai.md",
+  "autorius": "Henrikas Ibsenas",
+  "kurinys": "Lėlių namai"
+ },
+ {
+  "file": "konspektai/isiguras-neleisk-man-iseiti.md",
+  "autorius": "Kadzuo Išiguras",
+  "kurinys": "Neleisk man išeiti"
+ },
+ {
+  "file": "konspektai/ivanauskaite-kaip-uzsiauginti-baime.md",
+  "autorius": "Jurga Ivanauskaitė",
+  "kurinys": "Kaip užsiauginti baimę (pasirinkti apsakymai)"
+ },
+ {
+  "file": "konspektai/ivaskevicius-isvarymas.md",
+  "autorius": "Marius Ivaškevičius",
+  "kurinys": "Išvarymas"
+ },
+ {
+  "file": "konspektai/ivaskevicius-madagaskaras.md",
+  "autorius": "Marius Ivaškevičius",
+  "kurinys": "Madagaskaras"
+ },
+ {
+  "file": "konspektai/jonynas-eilerasciai.md",
+  "autorius": "Antanas A. Jonynas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/kafka-metamorfoze.md",
+  "autorius": "Francas Kafka",
+  "kurinys": "Metamorfozė"
+ },
+ {
+  "file": "konspektai/kajokas-eilerasciai.md",
+  "autorius": "Donaldas Kajokas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/kalinauskaite-niekada-nezinai.md",
+  "autorius": "Danutė Kalinauskaitė",
+  "kurinys": "Niekada nežinai (pasirinkti apsakymai)",
+  "tinka_ir": "pasirinktas apsakymas"
+ },
+ {
+  "file": "konspektai/kamiu-maras.md",
+  "autorius": "Alberas Kamiu",
+  "kurinys": "Maras"
+ },
+ {
+  "file": "konspektai/kamiu-svetimas.md",
+  "autorius": "Alberas Kamiu",
+  "kurinys": "Svetimas"
+ },
+ {
+  "file": "konspektai/katiliskis-miskais-ateina-ruduo.md",
+  "autorius": "Marius Katiliškis",
+  "kurinys": "Miškais ateina ruduo"
+ },
+ {
+  "file": "konspektai/kazlauskaite-eilerasciai.md",
+  "autorius": "Giedrė Kazlauskaitė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/kmita-pietinia-kronikas.md",
+  "autorius": "Rimantas Kmita",
+  "kurinys": "Pietinia kronikas"
+ },
+ {
+  "file": "konspektai/kondrotas-apsakymai.md",
+  "autorius": "Saulius Tomas Kondrotas",
+  "kurinys": "pasirinkti apsakymai"
+ },
+ {
+  "file": "konspektai/kreve-raganius.md",
+  "autorius": "Vincas Krėvė-Mickevičius",
+  "kurinys": "Raganius"
+ },
+ {
+  "file": "konspektai/kreve-skerdzius.md",
+  "autorius": "Vincas Krėvė-Mickevičius",
+  "kurinys": "Skerdžius"
+ },
+ {
+  "file": "konspektai/kreve-skirgaila.md",
+  "autorius": "Vincas Krėvė-Mickevičius",
+  "kurinys": "Skirgaila"
+ },
+ {
+  "file": "konspektai/krivickas-eilerasciai.md",
+  "autorius": "Bronius Krivickas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/kulbakas-vilnius.md",
+  "autorius": "Moišė Kulbakas",
+  "kurinys": "Vilnius"
+ },
+ {
+  "file": "konspektai/kuncinas-tula.md",
+  "autorius": "Jurgis Kunčinas",
+  "kurinys": "Tūla"
+ },
+ {
+  "file": "konspektai/kundera-nepakeliama-buties-lengvybe.md",
+  "autorius": "Milanas Kundera",
+  "kurinys": "Nepakeliama būties lengvybė"
+ },
+ {
+  "file": "konspektai/lagerliof-gestas-berlingas.md",
+  "autorius": "Selma Lagerliof",
+  "kurinys": "Sakmė apie Gestą Berlingą"
+ },
+ {
+  "file": "konspektai/landsbergis-barzda.md",
+  "autorius": "Algirdas Landsbergis",
+  "kurinys": "Barzda"
+ },
+ {
+  "file": "konspektai/lermontovas-musu-laiku-herojus.md",
+  "autorius": "Michailas Lermontovas",
+  "kurinys": "Mūsų laikų herojus"
+ },
+ {
+  "file": "konspektai/levis-jei-tai-zmogus.md",
+  "autorius": "Primas Levis",
+  "kurinys": "Jei tai žmogus"
+ },
+ {
+  "file": "konspektai/macernis-metai.md",
+  "autorius": "Vytautas Mačernis",
+  "kurinys": "Metai (pasirinkti eilėraščiai)"
+ },
+ {
+  "file": "konspektai/macernis-vizijos.md",
+  "autorius": "Vytautas Mačernis",
+  "kurinys": "Vizijos"
+ },
+ {
+  "file": "konspektai/mackus-eilerasciai.md",
+  "autorius": "Algimantas Mackus",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/maironis-eilerasciai.md",
+  "autorius": "Maironis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/manas-noveles.md",
+  "autorius": "Tomas Manas",
+  "kurinys": "pasirinktos novelės"
+ },
+ {
+  "file": "konspektai/marcenas-eilerasciai.md",
+  "autorius": "Aidas Marčėnas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/marcinkevicius-eilerasciai.md",
+  "autorius": "Justinas Marcinkevičius",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/marcinkevicius-mazvydas.md",
+  "autorius": "Justinas Marcinkevičius",
+  "kurinys": "Mažvydas"
+ },
+ {
+  "file": "konspektai/marcinkevicius-mindaugas.md",
+  "autorius": "Justinas Marcinkevičius",
+  "kurinys": "Mindaugas"
+ },
+ {
+  "file": "konspektai/markesas-simtas-metu-vienatves.md",
+  "autorius": "Gabrielis Garsija Markesas",
+  "kurinys": "Šimtas metų vienatvės"
+ },
+ {
+  "file": "konspektai/martinaitis-eilerasciai.md",
+  "autorius": "Marcelijus Martinaitis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/martinaitis-ese.md",
+  "autorius": "Marcelijus Martinaitis",
+  "kurinys": "pasirinkta esė"
+ },
+ {
+  "file": "konspektai/melvilis-mobis-dikas.md",
+  "autorius": "Hermanas Melvilis",
+  "kurinys": "Mobis Dikas, arba banginis"
+ },
+ {
+  "file": "konspektai/meras-lygiosios-trunka-akimirka.md",
+  "autorius": "Icchokas Meras",
+  "kurinys": "Lygiosios trunka akimirką"
+ },
+ {
+  "file": "konspektai/mickevicius-poemos-eilerasciai.md",
+  "autorius": "Adomas Mickevičius",
+  "kurinys": "pasirinkti eilėraščiai ar pasirinktos poemos (dramos) ištraukos"
+ },
+ {
+  "file": "konspektai/miliauskaite-eilerasciai.md",
+  "autorius": "Nijolė Miliauskaitė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/milosas-eilerasciai.md",
+  "autorius": "Česlovas Milošas",
+  "kurinys": "pasirinkti eilėraščiai ar esė"
+ },
+ {
+  "file": "konspektai/moljeras-tartiufas.md",
+  "autorius": "Moljeras",
+  "kurinys": "Tartiufas, arba apgavikas"
+ },
+ {
+  "file": "konspektai/mopasanas-noveles.md",
+  "autorius": "Gi de Mopasanas",
+  "kurinys": "pasirinktos novelės"
+ },
+ {
+  "file": "konspektai/navakas-ese.md",
+  "autorius": "Kęstutis Navakas",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/neris-prie-didelio-kelio.md",
+  "autorius": "Salomėja Nėris",
+  "kurinys": "pasirinkti eilėraščiai iš rinkinio „Prie didelio kelio“"
+ },
+ {
+  "file": "konspektai/norvilas-eilerasciai.md",
+  "autorius": "Gytis Norvilas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/nyka-niliunas-eilerasciai.md",
+  "autorius": "Alfonsas Nyka-Niliūnas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/onilas-elektrai-skirta-gedeti.md",
+  "autorius": "Judžinas O’Nilas",
+  "kurinys": "Elektrai skirta gedėti"
+ },
+ {
+  "file": "konspektai/orvelas-1984-ieji.md",
+  "autorius": "Džordžas Orvelas",
+  "kurinys": "1984-ieji"
+ },
+ {
+  "file": "konspektai/orvelas-gyvuliu-ukis.md",
+  "autorius": "Džordžas Orvelas",
+  "kurinys": "Gyvulių ūkis"
+ },
+ {
+  "file": "konspektai/osten-puikybe-ir-prietarai.md",
+  "autorius": "Džeinė Osten",
+  "kurinys": "Puikybė ir prietarai"
+ },
+ {
+  "file": "konspektai/ostrauskas-gyveno-karta-senelis-ir-senele.md",
+  "autorius": "Kostas Ostrauskas",
+  "kurinys": "Gyveno kartą senelis ir senelė"
+ },
+ {
+  "file": "konspektai/ozeskova-prie-nemuno.md",
+  "autorius": "Eliza Ožeškova",
+  "kurinys": "Prie Nemuno"
+ },
+ {
+  "file": "konspektai/papievis-eiti.md",
+  "autorius": "Valdas Papievis",
+  "kurinys": "Eiti"
+ },
+ {
+  "file": "konspektai/parulskis-eilerasciai.md",
+  "autorius": "Sigitas Parulskis",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/parulskis-ese.md",
+  "autorius": "Sigitas Parulskis",
+  "kurinys": "pasirinktos esė",
+  "tinka_ir": "Nuogi drabužiai"
+ },
+ {
+  "file": "konspektai/pukeleviciute-astuoni-lapai.md",
+  "autorius": "Birutė Pūkelevičiūtė",
+  "kurinys": "Aštuoni lapai"
+ },
+ {
+  "file": "konspektai/pukyte-ese.md",
+  "autorius": "Paulina Pukytė",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/putinas-altoriu-sesely.md",
+  "autorius": "Vincas Mykolaitis-Putinas",
+  "kurinys": "Altorių šešėly"
+ },
+ {
+  "file": "konspektai/putinas-eilerasciai.md",
+  "autorius": "Vincas Mykolaitis-Putinas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/radauskas-eilerasciai.md",
+  "autorius": "Henrikas Radauskas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/radvanas-radviliada.md",
+  "autorius": "Jonas Radvanas",
+  "kurinys": "Radviliada (ištraukos)"
+ },
+ {
+  "file": "konspektai/radvila-naslaitelis-kelione-i-jeruzale.md",
+  "autorius": "Mikalojus Kristupas Radvila Našlaitėlis",
+  "kurinys": "Kelionė į Jeruzalę (ištraukos)"
+ },
+ {
+  "file": "konspektai/radvilaviciute-ese.md",
+  "autorius": "Giedra Radvilavičiūtė",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/radzevicius-apsakymai.md",
+  "autorius": "Bronius Radzevičius",
+  "kurinys": "pasirinkti apsakymai",
+  "tinka_ir": "pasirinktas apsakymas"
+ },
+ {
+  "file": "konspektai/remarkas-vakaru-fronte-nieko-naujo.md",
+  "autorius": "Erichas Marija Remarkas",
+  "kurinys": "Vakarų fronte nieko naujo"
+ },
+ {
+  "file": "konspektai/rilke-eilerasciai.md",
+  "autorius": "Raineris Marija Rilkė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/sabaliauskaite-silva-rerum.md",
+  "autorius": "Kristina Sabaliauskaitė",
+  "kurinys": "Silva rerum"
+ },
+ {
+  "file": "konspektai/saja-mamutu-medziokle.md",
+  "autorius": "Kazys Saja",
+  "kurinys": "Mamutų medžioklė"
+ },
+ {
+  "file": "konspektai/saltenis-apsakymai.md",
+  "autorius": "Saulius Šaltenis",
+  "kurinys": "pasirinkti apsakymai"
+ },
+ {
+  "file": "konspektai/sasnauskas-ese.md",
+  "autorius": "Julius Sasnauskas",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/satrijos-ragana-sename-dvare.md",
+  "autorius": "Šatrijos Ragana",
+  "kurinys": "Sename dvare"
+ },
+ {
+  "file": "konspektai/savickis-noveles.md",
+  "autorius": "Jurgis Savickis",
+  "kurinys": "pasirinktos novelės"
+ },
+ {
+  "file": "konspektai/seinius-kuprelis.md",
+  "autorius": "Ignas Šeinius",
+  "kurinys": "Kuprelis"
+ },
+ {
+  "file": "konspektai/sekspyras-hamletas.md",
+  "autorius": "Viljamas Šekspyras",
+  "kurinys": "Hamletas"
+ },
+ {
+  "file": "konspektai/sekspyras-karalius-lyras.md",
+  "autorius": "Viljamas Šekspyras",
+  "kurinys": "Karalius Lyras"
+ },
+ {
+  "file": "konspektai/sekspyras-otelas.md",
+  "autorius": "Viljamas Šekspyras",
+  "kurinys": "Otelas"
+ },
+ {
+  "file": "konspektai/sekspyras-romeo-ir-dziuljeta.md",
+  "autorius": "Viljamas Šekspyras",
+  "kurinys": "Romeo ir Džuljeta"
+ },
+ {
+  "file": "konspektai/sekspyras-sonetai.md",
+  "autorius": "Viljamas Šekspyras",
+  "kurinys": "pasirinkti sonetai"
+ },
+ {
+  "file": "konspektai/selindzeris-rugiuose-prie-bedugnes.md",
+  "autorius": "Džeromas Deividas Selindžeris",
+  "kurinys": "Rugiuose prie bedugnės"
+ },
+ {
+  "file": "konspektai/senoves-graikijos-mitai.md",
+  "autorius": "Nežinomas (senovės graikų tautosaka)",
+  "kurinys": "Senovės Graikijos mitai"
+ },
+ {
+  "file": "konspektai/servantesas-don-kichotas.md",
+  "autorius": "Migelis de Servantesas",
+  "kurinys": "Don Kichotas (ištraukos)"
+ },
+ {
+  "file": "konspektai/skema-ataraxia.md",
+  "autorius": "Antanas Škėma",
+  "kurinys": "Ataraxia"
+ },
+ {
+  "file": "konspektai/skema-balta-drobule.md",
+  "autorius": "Antanas Škėma",
+  "kurinys": "Balta drobulė"
+ },
+ {
+  "file": "konspektai/skujeniekas-eilerasciai.md",
+  "autorius": "Knutas Skujeniekas",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/slepikas-mano-vardas-maryte.md",
+  "autorius": "Alvydas Šlepikas",
+  "kurinys": "Mano vardas – Marytė"
+ },
+ {
+  "file": "konspektai/sofoklis-antigone.md",
+  "autorius": "Sofoklis",
+  "kurinys": "Antigonė"
+ },
+ {
+  "file": "konspektai/solzenicynas-gulago-archipelagas.md",
+  "autorius": "Aleksandras Solženicynas",
+  "kurinys": "Gulago archipelagas (ištraukos)"
+ },
+ {
+  "file": "konspektai/sruoga-dievu-miskas.md",
+  "autorius": "Balys Sruoga",
+  "kurinys": "Dievų miškas"
+ },
+ {
+  "file": "konspektai/sruoga-milzino-paunksme.md",
+  "autorius": "Balys Sruoga",
+  "kurinys": "Milžino paunksmė"
+ },
+ {
+  "file": "konspektai/stankevicius-eilerasciai.md",
+  "autorius": "Rimvydas Stankevičius",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/staponkute-ese.md",
+  "autorius": "Dalia Staponkutė",
+  "kurinys": "pasirinkta esė"
+ },
+ {
+  "file": "konspektai/steinbekas-apie-peles-ir-zmones.md",
+  "autorius": "Džonas Steinbekas",
+  "kurinys": "Apie peles ir žmones"
+ },
+ {
+  "file": "konspektai/stendalis-raudona-ir-juoda.md",
+  "autorius": "Stendalis",
+  "kurinys": "Raudona ir juoda"
+ },
+ {
+  "file": "konspektai/strindbergas-sapnas.md",
+  "autorius": "Augustas Strindbergas",
+  "kurinys": "Sapnas"
+ },
+ {
+  "file": "konspektai/suckeveris-zaliasis-akvariumas.md",
+  "autorius": "Abraomas Suckeveris",
+  "kurinys": "Žaliasis akvariumas"
+ },
+ {
+  "file": "konspektai/sutema-eilerasciai.md",
+  "autorius": "Liūnė Sutema",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/symborska-eilerasciai.md",
+  "autorius": "Vislava Šymborska",
+  "kurinys": "eilėraščiai"
+ },
+ {
+  "file": "konspektai/tokarcuk-varyk-savo-arkla.md",
+  "autorius": "Olga Tokarčuk",
+  "kurinys": "Varyk savo arklą per mirusiųjų kaulus"
+ },
+ {
+  "file": "konspektai/tolstojus-ana-karenina.md",
+  "autorius": "Levas Tolstojus",
+  "kurinys": "Ana Karenina"
+ },
+ {
+  "file": "konspektai/vaiciulaitis-valentina.md",
+  "autorius": "Antanas Vaičiulaitis",
+  "kurinys": "Valentina"
+ },
+ {
+  "file": "konspektai/vaiciunaite-eilerasciai.md",
+  "autorius": "Judita Vaičiūnaitė",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/vaildas-doriano-grejaus-portretas.md",
+  "autorius": "Oskaras Vaildas",
+  "kurinys": "Doriano Grėjaus portretas"
+ },
+ {
+  "file": "konspektai/vaizgantas-dedes-ir-dedienes.md",
+  "autorius": "Juozas Tumas-Vaižgantas",
+  "kurinys": "Dėdės ir dėdienės"
+ },
+ {
+  "file": "konspektai/vaizgantas-nebylys.md",
+  "autorius": "Juozas Tumas-Vaižgantas",
+  "kurinys": "Nebylys"
+ },
+ {
+  "file": "konspektai/venclova-eilerasciai.md",
+  "autorius": "Tomas Venclova",
+  "kurinys": "pasirinkti eilėraščiai"
+ },
+ {
+  "file": "konspektai/venclova-ese.md",
+  "autorius": "Tomas Venclova",
+  "kurinys": "pasirinktos esė"
+ },
+ {
+  "file": "konspektai/vilimaite-apsakymai.md",
+  "autorius": "Bitė Vilimaitė",
+  "kurinys": "pasirinkti apsakymai",
+  "tinka_ir": "pasirinktas apsakymas"
+ },
+ {
+  "file": "konspektai/viljamsas-geismu-tramvajus.md",
+  "autorius": "Tenesis Viljamsas",
+  "kurinys": "Geismų tramvajus"
+ },
+ {
+  "file": "konspektai/vonegutas-skerdykla-nr-5.md",
+  "autorius": "Kurtas Vonegutas",
+  "kurinys": "Skerdykla Nr. 5"
+ },
+ {
+  "file": "konspektai/vulf-ponia-delovej.md",
+  "autorius": "Virdžinija Vulf",
+  "kurinys": "Ponia Delovėj"
+ },
+ {
+  "file": "konspektai/zadanas-eilerasciai.md",
+  "autorius": "Serhijus Žadanas",
+  "kurinys": "eilėraščiai"
+ },
+ {
+  "file": "konspektai/zadanas-internatas.md",
+  "autorius": "Serhijus Žadanas",
+  "kurinys": "Internatas"
+ },
+ {
+  "file": "konspektai/zebaldas-austerlicas.md",
+  "autorius": "Vinfrydas Georgas Zėbaldas",
+  "kurinys": "Austerlicas"
+ },
+ {
+  "file": "konspektai/zemaite-apsakymai.md",
+  "autorius": "Žemaitė",
+  "kurinys": "pasirinkti apsakymai (apysaka)"
+ }
+]

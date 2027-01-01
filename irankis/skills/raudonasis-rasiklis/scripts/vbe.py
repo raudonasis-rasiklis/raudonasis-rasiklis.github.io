@@ -2,11 +2,18 @@
 """VBE įrankis: kūrinių paieška, rašinio patikra, citatos, balai, versija. Tik standartinė biblioteka."""
 import argparse
 import collections
+import concurrent.futures
 import difflib
+import functools
 import json
+import os
 import pathlib
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
+import time
 import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -51,30 +58,94 @@ def bauda(kursas, zodziai):
     return next((b for iki, b in ATIMTI if truksta <= iki), None)
 
 
+# ---------------------------------------------------------- biblioteka
+# Įrankyje yra tik privalomų kūrinių konspektai ir tekstai. Visi kiti – viešoje repozitorijoje.
+REPO = "https://github.com/raudonasis-rasiklis/raudonasis-rasiklis.github.io"
+BE_RYSIO = f"RYŠIO SU GITHUB NĖRA: turiu tik privalomus kūrinius. Visi kiti – {REPO}"
+
+
+def atsiusk(url, sek=8):
+    import urllib.request
+    with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=sek) as ats:
+        return ats.read(5_000_000).decode("utf-8", "replace")
+
+
+def vienas_failas(kelias):
+    """Vienas failas be git. „Claude“ aplinkoje leidžiamas github.com, o raw nukreipia kitur, todėl yra ir puslapio kelias."""
+    try:
+        return atsiusk(f"{REPO}/raw/main/{kelias}")
+    except (OSError, ValueError):
+        pass
+    try:
+        m = re.search(r'"rawLines":(\[.*?\]),"styling', atsiusk(f"{REPO}/blob/main/{kelias}?plain=1"), re.S)
+        return "\n".join(json.loads(m.group(1))) + "\n" if m else None
+    except (OSError, ValueError):
+        return None
+
+
+@functools.lru_cache(None)
+def biblioteka():
+    """Aplankas su visais konspektais ir tekstais iš GitHub (laikomas parą) arba None, jei ryšio nėra."""
+    kur = pathlib.Path(tempfile.gettempdir()) / "raudonasis-rasiklis-biblioteka"
+    zyma = kur / "data/tekstai.json"
+    if zyma.exists() and time.time() - zyma.stat().st_mtime < 86400:
+        return kur
+    laikinas = pathlib.Path(tempfile.mkdtemp(prefix="rasiklis-"))
+    try:
+        nauja = laikinas / "b"
+        try:
+            for k in (["clone", "-q", "--depth", "1", "--filter=blob:none", "--sparse", REPO, str(nauja)],
+                      ["-C", str(nauja), "sparse-checkout", "set", "konspektai", "tekstai", "data"]):
+                subprocess.run(["git", *k], check=True, capture_output=True, timeout=60, env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+        except (OSError, subprocess.SubprocessError):
+            shutil.rmtree(nauja, ignore_errors=True)
+            keliai = [k["file"] for k in duomenys("konspektai") + duomenys("tekstai")] + ["data/tekstai.json"]
+            if vienas_failas(keliai[-1]) is None:
+                return None
+            with concurrent.futures.ThreadPoolExecutor(8) as ex:
+                for k, t in zip(keliai, ex.map(vienas_failas, keliai)):
+                    if t is None:
+                        return None
+                    (nauja / k).parent.mkdir(parents=True, exist_ok=True)
+                    (nauja / k).write_text(t, encoding="utf-8")
+        if not (nauja / "data/tekstai.json").exists():
+            return None
+        shutil.rmtree(kur, ignore_errors=True)
+        try:
+            shutil.move(str(nauja), str(kur))
+        except OSError:
+            return None
+        return kur
+    finally:
+        shutil.rmtree(laikinas, ignore_errors=True)
+
+
+def rodyk_biblioteka(a):
+    b = biblioteka()
+    print(f"Visi konspektai ir laisvi tekstai: {b}\nIeškoti: grep -rn \"žodis\" {b}/tekstai" if b else BE_RYSIO)
+
+
 # ---------------------------------------------------------- konspektas
-def visi_konspektai():
-    """references/konspektai/<raidė>.md: po kelis konspektus faile, kiekvienas prasideda <!-- konspektas: vardas -->."""
-    for p in sorted((ROOT / "references/konspektai").glob("*.md")):
-        d = re.split(r"^<!-- konspektas: ([\w-]+) -->\n", skaityk(p), flags=re.M)
-        for vardas, txt in zip(d[1::2], d[2::2]):
-            def laukas(k):
-                m = re.search(rf'^{k}:\s*"?(.*?)"?\s*$', txt, re.M)
-                return m.group(1) if m else ""
-            yield {"vardas": vardas, "failas": p.relative_to(ROOT).as_posix(), "tekstas": txt.strip(),
-                   **{k: laukas(k) for k in ("autorius", "kurinys", "tinka_ir")}}
-
-
 def konspektas(a):
-    visi, q = list(visi_konspektai()), a.uzklausa.strip()
+    q = a.uzklausa.strip()
     zodziai = re.findall(r"\w+", paprastai(q))
-    rasta = [k for k in visi if k["vardas"] == q.removesuffix(".md")] or [k for k in visi if zodziai and all(
-        z in paprastai(" ".join((k["vardas"], k["autorius"], k["kurinys"], k["tinka_ir"]))) for z in zodziai)]
+    visi = duomenys("konspektai")
+    vardas = lambda k: pathlib.PurePosixPath(k["file"]).stem
+    rasta = [k for k in visi if vardas(k) == q.removesuffix(".md")] or [k for k in visi if zodziai and all(
+        z in paprastai(" ".join((vardas(k), k["autorius"], k["kurinys"], k.get("tinka_ir", "")))) for z in zodziai)]
     if len(rasta) == 1:
-        print(f"[{rasta[0]['failas']}]\n{rasta[0]['tekstas']}")
+        f = rasta[0]["file"]
+        p = ROOT / f
+        if not p.exists():
+            p = (biblioteka() or ROOT) / f
+        if p.exists():
+            print(f"[{p}]\n{skaityk(p)}")
+        else:
+            print(f"{BE_RYSIO}\nŠis konspektas: {REPO}/blob/main/{f}\nJo turinio neatkurk iš atminties.")
     elif rasta:
         print("Tinka keli:")
         for k in rasta:
-            print(f"- {k['vardas']}: {k['autorius']}. {k['kurinys']}")
+            print(f"- {vardas(k)}: {k['autorius']}. {k['kurinys']}")
     else:
         print("Tokio konspekto nėra. Kūrinį ir nuorodas rodo komanda rask.")
 
@@ -96,7 +167,7 @@ def rask(a):
         return
     prieiga, tekstai, saltiniai = duomenys("prieiga"), duomenys("tekstai"), duomenys("saltiniai")
     konspektai = collections.defaultdict(list)
-    for k in visi_konspektai():
+    for k in duomenys("konspektai"):
         konspektai[k["autorius"]].append(k)
     rodyta = set()
     for r in rasta:
@@ -120,9 +191,10 @@ def rask(a):
         rodyta.add(r["autorius"])
         for t in tekstai:
             if t["autorius"] == r["autorius"]:
-                print(f"- Visas laisvas tekstas čia: {t['file']} („{t['kurinys']}“)")
+                yra = (ROOT / t["file"]).exists()
+                print(f"- Visas laisvas tekstas „{t['kurinys']}“: " + (t["file"] if yra else f"{REPO}/blob/main/{t['file']} (failą atsiunčia komanda biblioteka)"))
         for k in konspektai.get(r["autorius"], []):
-            print(f"- Konspektas „{k['kurinys']}“: python3 scripts/vbe.py konspektas {k['vardas']}")
+            print(f"- Konspektas „{k['kurinys']}“: python3 scripts/vbe.py konspektas {pathlib.PurePosixPath(k['file']).stem}")
         for s in saltiniai:
             if s["autorius"] == r["autorius"]:
                 print(f"- Apie autorių: {s['url']}")
@@ -268,19 +340,23 @@ def tikrink(a):
 
 
 # -------------------------------------------------------------- tekstas
-def skyreliai():
+def skyreliai(saknis=ROOT):
     """Kiekvienas laisvų tekstų eilėraštis ar skyrius: (failas, pavadinimas, tekstas)."""
-    for p in sorted((ROOT / "tekstai").rglob("*.md")):
+    for p in sorted((saknis / "tekstai").rglob("*.md")):
         if p.name == "README.md":
             continue
         for d in re.split(r"^(?=#{1,4} )", be_antrastes(skaityk(p)), flags=re.M):
             m = re.match(r"#{1,4} (.+)\n", d)
             if m:
-                yield p.relative_to(ROOT).as_posix(), m.group(1).strip(), d.strip()
+                yield p.relative_to(saknis).as_posix(), m.group(1).strip(), d.strip()
 
 
 def tekstas(a):
-    visi, q = list(skyreliai()), paprastai(a.pavadinimas).strip(" „“\"")
+    q = paprastai(a.pavadinimas).strip(" „“\"")
+    b = biblioteka()
+    if not b:
+        print(BE_RYSIO + "\n")
+    visi = list(skyreliai(b or ROOT))
     rasta = [x for x in visi if paprastai(x[1]).strip(" „“\"") == q] or [x for x in visi if q in paprastai(x[1])]
     if len(rasta) == 1 or (rasta and a.visi):
         for f, _, t in rasta:
@@ -291,7 +367,7 @@ def tekstas(a):
             print(f"- {v}  [{f}]")
     else:
         zod = [(f, v) for f, v, t in visi if q in paprastai(t)]
-        print("Tokio pavadinimo nėra." + (" Žodis yra šių kūrinių tekste:" if zod else ""))
+        print(("Tokio pavadinimo nėra." if b else "Tarp privalomų kūrinių tokio pavadinimo nėra; kitų patikrinti negaliu.") + (" Žodis yra šių kūrinių tekste:" if zod else ""))
         for f, v in zod[:40]:
             print(f"- {v}  [{f}]")
 
@@ -337,15 +413,18 @@ class Tekstas:
 def citatos(a):
     txt = skaityk(a.failas)
     saltiniai = [Tekstas(pathlib.Path(p).name, be_antrastes(skaityk(p))) for p in a.tekstas]
-    laisvi = []
+    laisvi, b = [], a.tekstai and biblioteka()
+    saknis = b or ROOT
     if a.tekstai:
-        laisvi = [Tekstas(p.relative_to(ROOT).as_posix(), be_antrastes(skaityk(p)))
-                  for p in sorted((ROOT / "tekstai").rglob("*.md")) if p.name != "README.md"]
+        if not b:
+            print(BE_RYSIO + "\n")
+        laisvi = [Tekstas(p.relative_to(saknis).as_posix(), be_antrastes(skaityk(p)))
+                  for p in sorted((saknis / "tekstai").rglob("*.md")) if p.name != "README.md"]
     if not saltiniai and not laisvi:
         sys.exit("Nurodyk --tekstas FAILAS ir (arba) --tekstai")
     pavad = {paprastai(r["kurinys"]) for v in ("lietuviu_autoriai", "pasaulio_autoriai", "papildomi_9_10", "tekstai")
              for r in duomenys(v)} | {
-        paprastai(re.sub(r"\s*\(.*", "", v)).strip(" „“.") for _, v, _ in skyreliai()} - {""}
+        paprastai(re.sub(r"\s*\(.*", "", v)).strip(" „“.") for _, v, _ in skyreliai(saknis)} - {""}
 
     def pavadinimas(c):
         """Tikslus ar prie sakinio priderintas pavadinimas: „Vakare“, „Dievų miške“."""
@@ -397,6 +476,9 @@ def citatos(a):
             blogos += 1
             gal = "  Jei tai pavadinimas, forma derinama prie sakinio." if len(c.split()) < 3 else ""
             print(f"NESUTAMPA  „{rodyk}“\n           tekste: „{vieta}“  [{vardas}]{gal}")
+        elif a.tekstai and not b:
+            blogos += 1
+            print(f"NEPATIKRINTA „{rodyk}“  (ne iš privalomų kūrinių; be ryšio su GitHub patikrinti negaliu – taip ir pasakyk)")
         else:
             blogos += 1
             print(f"NERASTA    „{rodyk}“  (pavadinimas, sąvoka, kitas kūrinys arba išgalvota)")
@@ -450,7 +532,6 @@ def kalbejimas(a):
 
 
 # ------------------------------------------------------------- versija
-REPO = "https://github.com/raudonasis-rasiklis/raudonasis-rasiklis.github.io"
 SVETAINE = "https://raudonasis-rasiklis.github.io/ATSISIUSTI/"
 
 
@@ -467,11 +548,9 @@ def versija(a):
     print(f"Raudonasis rašiklis {mano['versija']} ({mano['data']})")
     # „Claude“ aplinkoje github.com dažniausiai pasiekiamas, kiti adresai – ne visada, todėl yra ir atsarginiai
     saltiniai = (REPO + "/raw/main/ATSISIUSTI/versija.json", REPO + "/blob/main/ATSISIUSTI/versija.json", SVETAINE + "versija.json")
-    import urllib.request
     for url in saltiniai:
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=6) as ats:
-                rasta = re.findall(r'versija\\?"\s*:\s*\\?"(\d+\.\d+\.\d+)', ats.read(2_000_000).decode("utf-8", "replace"))
+            rasta = re.findall(r'versija\\?"\s*:\s*\\?"(\d+\.\d+\.\d+)', atsiusk(url, 6))
         except (OSError, ValueError):
             continue
         if rasta:
@@ -517,6 +596,7 @@ def main():
     q.add_argument("--bendras", type=int, choices=range(5), required=True)
     q.add_argument("--detalus", required=True)
     q.set_defaults(f=kalbejimas)
+    s.add_parser("biblioteka").set_defaults(f=rodyk_biblioteka)
     s.add_parser("versija").set_defaults(f=versija)
     a = p.parse_args()
     try:

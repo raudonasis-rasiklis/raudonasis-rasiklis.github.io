@@ -12,7 +12,7 @@ Naudojimo sąlygos (`LEGAL.md`) galioja nuo 2026-12-31. Versijos iki pakeitimo `
 | `data/prieiga.json` | Teisėtos nuorodos | Pagrindas iki `455aca2`, CC0. Vėliau pridėtos LRT, bibliotekų ir kitos nuorodos |
 | `data/saltiniai.json` | VLE straipsniai apie autorius | Po `455aca2` (`1d9d6b7`): taikoma `LEGAL.md` |
 | `references/uzduotys.md` | Egzaminų užduočių sąrašas. Pačias užduotis parengė NŠA | Pagrindas iki `455aca2`, CC0 |
-| `references/konspektai/` | Mūsų konspektai | Po `455aca2` |
+| `konspektai/`, `data/konspektai.json` | Mūsų konspektai | Po `455aca2` |
 | `references/kriterijai.md`, `references/rasytojo-taisykles.md` | Iš mūsų `deepseek/` instrukcijų | Po `455aca2` |
 | `references/geras-rasinys.md`, `references/interpretacija.md`, `references/vengtini-zodziai.md` | NŠA dokumentų, mokytojų, 100 balų gavusių mokinių ir tyrimo mintys savais žodžiais. Šaltiniai – pačiuose failuose | Po `455aca2` |
 | `references/kalbejimas.md`, `references/egzaminas.md` | NŠA dokumentai savais žodžiais, šaltiniai pačiuose failuose | Po `455aca2` |

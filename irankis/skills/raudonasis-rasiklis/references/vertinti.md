@@ -13,6 +13,7 @@ Kursas, užduoties formuluotė, pateiktas tekstas ir rašinys.
 - **Yra tik rašinys.** 2025–2026 m. užduotį gali atpažinti pagal `uzduotys.md` ir atsidaryti jos PDF. Jei nepavyksta, įvertink kalbą ir tai, ką gali, turinio balus vadink preliminariais ir pasakyk, ko trūksta. Darbo dėl to nestabdyk.
 - **Ranka rašyto darbo nuotrauka.** Pirma perrašyk pažodžiui, su visomis klaidomis. Neįskaitomas vietas žymėk [?] ir klaidomis jų nelaikyk. Perrašą parodyk, nes nuo jo priklauso balas.
 - **Rašė tu pats šiame pokalbyje.** Savo tekstą vertinsi per gerai. Jei gali paleisti atskirą agentą, vertinti duok jam: tik užduotį, tekstą, rašinį ir šio skill kelią, be rašymo istorijos. Jei negali, pasakyk, kad vertinimas ne visai nepriklausomas.
+- **Rašinys per trumpas** (A mažiau nei 300, B mažiau nei 250 žodžių). NŠA vertina tik turinį. Tai svarbiausia žinia mokiniui: pasakyk ją pirmą, su skaičiumi, kiek žodžių trūksta. Kalbos lentelėje parodyk iki 5 klaidų, kad mokytųsi, bet balų už jas nerašyk. Parodyk, kurią jo mintį verta išplėsti, ne liepk „rašyti daugiau“.
 
 ## Eiga
 
@@ -68,7 +69,7 @@ Neįtraukta į balą. Praleisk, jei nieko nėra.
 Viena užduotis, 2–3 mokinio sakiniai.
 ```
 
-- **„Pabandyk pats“.** Imk klaidų rūšį arba turinio spragą, kuri kartojasi ar kainuoja daugiausia. Taisyklę paaiškink dviem sakiniais su savo pavyzdžiu, tada duok 2–3 vietas iš jo rašinio pataisyti pačiam. Tų vietų lentelėje palik klaidą ir taisyklę, o vietoj pataisymo rašyk „tau“. Kai atsako, pasakyk, kas teisinga ir kodėl; nepavyko – kita užuomina, tik tada atsakymas. Klaidų beveik nėra – duok sustiprinti vieną argumentą. Praleisk, jei prašė tik balo.
+- **„Pabandyk pats“.** Imk klaidų rūšį arba turinio spragą, kuri kartojasi ar kainuoja daugiausia. Taisyklę paaiškink dviem sakiniais su savo pavyzdžiu, tada duok 2–3 vietas iš jo rašinio pataisyti pačiam. Tų vietų lentelėje palik klaidą ir taisyklę, o vietoj pataisymo rašyk „tau“. Atsakymo neišduok ir kitur: nei „Ką taisyti pirmiausia“, nei paties pavyzdžio sakiniu. Kai atsako, pasakyk, kas teisinga ir kodėl; nepavyko – kita užuomina, tik tada atsakymas. Klaidų beveik nėra – duok sustiprinti vieną argumentą. Praleisk, jei prašė tik balo.
 - Kalbos klaidų daug (daugiau kaip apie 15) – lentelėje parodyk visas, bet sugrupuok pagal taisyklę: dvylika nosinių yra viena pamoka, ne dvylika.
 - Taisyk sakiniais, viso rašinio neperrašyk, nebent paprašo: tada jau vertintum savo, ne mokinio darbą.
 - Gerai padarytą vietą paminėk tik tada, kai ją verta išlaikyti ar pakartoti. Tuščių pagyrų nerašyk.

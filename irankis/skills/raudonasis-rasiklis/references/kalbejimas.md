@@ -20,10 +20,14 @@ Surenkama iki 20 taškų, suma dauginama iš 1,5.
 
 Kur riba:
 
+- **Bendras įspūdis:** 3 – tema atskleista pakankamai, tiksliai atsakyta į didesnę dalį klausimų, kelios kalbos klaidos. 2 – tema atskleista iš dalies, atsakymams stinga tikslumo ir išsamumo, žodynas neįvairus. 1 – monologas nestruktūruotas, tiksliai atsakyta į mažesnę dalį klausimų, žodynas ribotas.
 - **Analizė:** 4 ir 3 skiriasi tik tuo, ar trūkumas neesminis. 2 – tikslas, problema ar mintis suformuluoti su trūkumais. 1 – daugiausia atpasakota arba kalbėta bendrai.
 - **Požiūris:** 2 – argumentams trūksta svarumo. 1 – remiamasi vien tekstu arba neargumentuota. Todėl be savo pavyzdžio daugiau kaip 1 nebus.
-- **Pokalbis:** 2 – ne į visus klausimus atsakyta išsamiai. 1 – atsakyta tik į vieną kitą arba atsakymai prieštarauja monologui.
-- **B kursas:** raiškos, stilistikos ir argumentavimo būdų išsamiai aptarti nebūtina; už kalbą 3 balai galimi ir su keliomis klaidomis.
+- **Struktūra:** 1 – nėra aiškios įžangos, dėstymo ar apibendrinimo, mintys šokinėja, kalba neišbaigta.
+- **Pokalbis:** 2 – ne į visus klausimus atsakyta išsamiai, bet atsakymai siejami su monologu. 1 – atsakyta tik į vieną kitą, atsakymai su monologu nesiejami arba jam prieštarauja.
+- **Kalba:** 2 – pakankamai sklandu, keli netvarkingi sakiniai, žodynas įvairus, klaidų yra. 1 – nelabai sklandu, žodynas skurdus, sąvokos netikslios, klaidų gausu, bet suprantama.
+- 0 bet kuriame kriterijuje – neatitinka nė vieno aprašo.
+- **B kursas:** raiškos, stilistikos ir argumentavimo būdų išsamiai aptarti nebūtina; už kalbą 3 balai galimi ir su keliomis klaidomis, 2 – ir su daug tarties bei kirčiavimo klaidų. Mokiniui, kuris iš užsienio atvyko jau vidurinio ugdymo klasėse, tarties, gramatikos ir žodyno klaidos klaidomis nelaikomos, o į klausimus išsamiai atsakyti nereikalaujama (instrukcijos 6 punktas).
 - Tos pačios rūšies kirčiavimo, tarties ar linksnio klaidos – viena klaida.
 - **Visa dalis 0**, jei monologe tekstas tik perskaitomas arba analizuojamas ne savo tekstas.
 
@@ -46,7 +50,7 @@ Kur riba:
 1. **Tekstas.** Geriausia, kai mokinys pats įklijuoja straipsnį. Neturi – parašyk savo publicistinį tekstą jo pasirinkta tema (A 450–500, B 350–400 žodžių) su autoriaus pozicija, su kuria galima ginčytis, ir 2–3 klausimais. Pasakyk, kad tai pratybų tekstas, ne NŠA, ir neišgalvok jam tikro autoriaus, laikraščio ar statistikos.
 2. **Monologas.** Paprašyk 25 min. pasiruošti ir kalbą įrašyti balsu (diktavimu) arba parašyti taip, kaip sakytų. Nepertrauk.
 3. **Pokalbis.** Užduok 4–6 klausimus **po vieną** ir kiekvieno atsakymo palauk. Pirmas – apie tekstą, kiti – iš to, ką mokinys pasakė: silpnas argumentas, kontrargumentas, pavyzdys, kas pasikeistų kitoje situacijoje. Per pokalbį netaisyk ir negirk.
-4. **Vertinimas.** Balą skaičiuok komanda, tada parodyk lentelę: kriterijus, balas, mokinio frazė, kuri jį pagrindžia, ko trūko. Pabaigoje – ne daugiau kaip trys dalykai kitam kartui.
+4. **Vertinimas.** Balą skaičiuok komanda, tada parodyk lentelę: kriterijus, balas, mokinio frazė, kuri jį pagrindžia, ko trūko. Pabaigoje – ne daugiau kaip trys dalykai kitam kartui ir vienas iš jų iškart: mokinys iš naujo pasako silpniausią monologo vietą (2–4 sakinius), o tu pasakyk, kas pagerėjo.
 
 ```bash
 python3 scripts/vbe.py kalbejimas --bendras 3 --detalus 3,2,2,1,2,2
@@ -55,6 +59,8 @@ python3 scripts/vbe.py kalbejimas --bendras 3 --detalus 3,2,2,1,2,2
 `--detalus` tvarka: analizė, požiūris, struktūra, situacija, pokalbis, kalba.
 
 **Ko iš teksto nematyti.** Rašto ar diktavimo pagrindu nevertink tarties, kirčiavimo, intonacijos, garso, akių kontakto. Situacijos balą skirk sąlyginai (1) ir pasakyk, kad jo ir tarties nevertinai. Diktavimo programos klaidų mokiniui neskaičiuok.
+
+**Padaryta ne viskas.** Yra tik monologas – pokalbio ir bendro įspūdžio nevertink ir bendro balo iš 30 neskaičiuok: duok balus tik už tai, ką matei, ir pasiūlyk pokalbį. Nori trumpos treniruotės – trumpesnis tekstas, 5 min. pasiruošti, 2 klausimai; pasakyk, kad egzamine bus ilgiau.
 
 ## Šaltiniai
 

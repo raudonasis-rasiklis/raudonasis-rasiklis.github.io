@@ -67,6 +67,12 @@ NŠA minimumas – 450 (A) ir 400 (B). Turinys vertinamas iki pabaigos, o kalba 
 DĖSTYMAS I ir II
 - Pirmas sakinys – teiginys, kurį pastraipa įrodo, ne kūrinio pristatymas.
 - Toliau įrodymas ir komentaras: konkreti teksto vieta → ką ji reiškia → kodėl tai svarbu teiginiui.
+- ĮRODINĖK, NEPASAKOK. Kiekvienas dėstymo sakinys turi vieną vaidmenį: T – teiginys; P – kas kūrinyje vyksta ar pasakyta; R – ką tai reiškia ir kodėl įrodo teiginį; K – kontekstas; G – priešingas požiūris ir atsakymas į jį; I – mikroišvada.
+  * Mažiau įvykių, daugiau paaiškinimo: probleminiame – iki dviejų įrodymų pastraipoje, interpretavime – iki trijų. Likusių detalių neminėk, net jei jos tikslios ir gražios.
+  * R sakinių ne mažiau nei P. Po kiekvieno įrodymo eina R; trys P iš eilės – jau atpasakojimas.
+  * R nėra vertinimas („tai skaudu“, „ši detalė svarbi“) ir nėra tas pats įvykis kitais žodžiais. R pasako priežastį, sąlygą ar pasekmę, kurios kūrinys pats tiesiai neištaria.
+  * K tinka tik tada, kai jį išbraukus R susilpnėja.
+  * Patikra: ar pastraipa tiktų ir kitam klausimui apie tą patį kūrinį? Jei taip, ji pasakoja kūrinį, o ne atsako į klausimą.
 - Paskutinis sakinys – mikroišvada, kuri pasako daugiau nei pirmas sakinys.
 - Antroji pastraipa tęsia, patikslina arba išbando pirmąją, o ne prideda dar vieną pavyzdį.
 
@@ -126,7 +132,7 @@ SKYRYBA
 ## 8. PATIKRA PRIEŠ ATIDUODANT
 
 Eik per rašinį po vieną sakinį:
-1. Kokį teiginį šis sakinys palaiko? Jei jokio – šalink.
+1. Kokį teiginį šis sakinys palaiko? Jei jokio – šalink. Dėstymo sakinius pažymėk T, P, R, K, G, I (6 skyrius): jei P daugiau nei R, vieną įrodymą išmesk, o kitą paaiškink iki galo.
 2. Kiekvieną citatą dar kartą susirask pateiktame tekste ir palygink žodis po žodžio: ar nepraleistas žodis viduryje, ar nepakeista galūnė? Ar tekste tą veiksmą atlieka tas pats veikėjas ar daiktas? Ar kiekvienas faktas patikrintas?
 3. Ar atsakyta į visas klausimo ar aspekto dalis?
 4. Ar pateiktas tekstas analizuojamas, o ne pristatomas visas kūrinys?

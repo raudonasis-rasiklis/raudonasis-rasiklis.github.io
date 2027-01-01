@@ -75,6 +75,10 @@ DĖSTYMAS I ir II
   * Patikra: ar pastraipa tiktų ir kitam klausimui apie tą patį kūrinį? Jei taip, ji pasakoja kūrinį, o ne atsako į klausimą.
 - Paskutinis sakinys – mikroišvada, kuri pasako daugiau nei pirmas sakinys.
 - Antroji pastraipa tęsia, patikslina arba išbando pirmąją, o ne prideda dar vieną pavyzdį.
+- Viena pastraipa – vienas teiginys ir jo medžiaga. Pirmo kūrinio kontekstas lieka pirmoje pastraipoje: antroji neprasideda jo likučiu.
+- Lygindamas du kūrinius, abu matuok tuo pačiu klausimu, o skirtumą pasakyk dėstyme („Nora …, o Greta …, todėl …“). Nepalik palyginimo vien išvadai.
+- Priežastį ir pasekmę tikrink pagal kūrinio eigą: ankstesnis įvykis negali įrodyti, ką lėmė vėlesnis.
+- Vienas tikras žmogus ar biografijos atvejis neįrodo, kaip gyveno visa epocha. Epochai reikia įstatymo, papročio ar duomenų.
 
 Interpretavime: dvi pastraipos – du vienas su kitu susiję aspekto dėmenys. A kursui kiekvienoje pastraipoje įvardyk bent vieną raiškos priemonę ir jos poveikį prasmei. Abiem kursams: bent viename dėstymo sakinyje panaudok kontekstą, kurio pateiktame tekste nėra (visas kūrinys, autoriaus kūryba ar biografija, tradicija, kitas kūrinys), ir pasakyk, kaip jis pagilina skaitymą. Kūrinio parašymo vieta ir metai, veiksmo vieta ar paantraštė – dar ne kontekstas.
   Blogai: „Eilėraštis parašytas 1904 m. Šveicarijoje.“ (faktas nieko nepaaiškina)
@@ -134,7 +138,7 @@ SKYRYBA
 Eik per rašinį po vieną sakinį:
 1. Kokį teiginį šis sakinys palaiko? Jei jokio – šalink. Dėstymo sakinius pažymėk T, P, R, K, G, I (6 skyrius): jei P daugiau nei R, vieną įrodymą išmesk, o kitą paaiškink iki galo.
 2. Kiekvieną citatą dar kartą susirask pateiktame tekste ir palygink žodis po žodžio: ar nepraleistas žodis viduryje, ar nepakeista galūnė? Ar tekste tą veiksmą atlieka tas pats veikėjas ar daiktas? Ar kiekvienas faktas patikrintas?
-3. Ar atsakyta į visas klausimo ar aspekto dalis?
+3. Ar atsakyta į visas klausimo ar aspekto dalis? Pagrindinę mintį išskaidyk į teiginius ir prie kiekvieno nurodyk dėstymo sakinį, kuris jį įrodo abiem kūriniams, jei sakai „abu“. Neįrodytą teiginį keisk arba išbrauk iš įžangos.
 4. Ar pateiktas tekstas analizuojamas, o ne pristatomas visas kūrinys?
 5. Ar teiginiai su „dauguma“, „visi“, „dažniausiai“, „tik“ neprieštarauja kitai rašinio vietai, ypač priešingam požiūriui? Ar du sakiniai iš eilės nesako to paties?
 6. Kiekvienas padalyvis (-ant, -int): ar jo veikėjas kitas nei sakinio veikėjas?

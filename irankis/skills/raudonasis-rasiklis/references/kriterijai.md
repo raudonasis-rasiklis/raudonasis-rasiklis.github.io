@@ -93,6 +93,10 @@ KO IEŠKOTI PIRMIAUSIA (už tai NŠA ekspertai atėmė taškų ir stipriems raš
 - Atkartojama vadovėlinė interpretacija.
 - Tas pats argumentas pakartojamas kitais žodžiais, ypač kai pastraipoje keli sakiniai iš eilės teigia tą patį.
 - Nutylėtas epizodas ar pabaiga, prieštaraujanti tezei.
+- Įžangos teiginys, kurio dėstymas neįrodo arba įrodo tik vienam iš dviejų kūrinių („abiejuose …“).
+- Pastraipa apie du dalykus: pradedama ankstesnio kūrinio kontekstu, tęsiama kitu kūriniu.
+- Ankstesnis siužeto įvykis pateiktas kaip vėlesnio pasekmė; vieno žmogaus atvejis – kaip visos epochos įrodymas.
+- Citatų nebuvimas pats savaime nėra klaida: NŠA jų skaičiaus nenustato.
 
 ## 5. KALBOS LENTELĖS (klaidų skaičius → taškai)
 

@@ -14,7 +14,7 @@ Nora Helmer atrodo laiminga žmona ir trijų vaikų motina. Kai iškyla jos pasl
 ## Kontekstas
 
 - Išspausdinta Kopenhagoje 1879 m. gruodžio 4 d., pastatyta gruodžio 21 d.
-- Pjesė remiasi Ibseno pažįstamos Lauros Kyler istorija: ji suklastojo čekį, kad išgydytų vyrą, ir pateko į psichiatrijos ligoninę.
+- Pjesė remiasi Ibseno pažįstamos rašytojos Lauros Kieler istorija. Ji slapta pasiskolino banke vyrui gydyti ir negalėjo grąžinti. Vyras pareikalavo skyrybų, ji pateko į psichiatrijos ligoninę, bet paskui dėl vaikų pas šeimą grįžo – priešingai nei Nora. Kas ją paguldė, šaltiniai pasakoja nevienodai.
 - Pjesėje sakoma, kad žmona be vyro sutikimo skolintis negali. Norvegijos įstatymas teisę pačiai tvarkyti savo uždarbį ištekėjusiai moteriai pripažino tik 1888 m.
 - Vokietijai Ibsenas parašė kitą pabaigą, kurioje Nora lieka, bet pats ją vadino barbarišku smurtu prieš pjesę. Šiandien beveik visur vaidinama tikroji.
 
@@ -62,5 +62,6 @@ Nora Helmer atrodo laiminga žmona ir trijų vaikų motina. Kai iškyla jos pasl
 ## Šaltiniai
 
 - [Visas tekstas angliškai (vertė R. F. Sharp), „Project Gutenberg“](https://www.gutenberg.org/ebooks/2542)
+- [Danų biografijų žodynas: Laura Kieler](https://biografiskleksikon.lex.dk/Laura_Kieler)
 - [Norvegijos leidinys Paryžiaus parodai, 1900 m.: 1888 m. įstatymas](https://runeberg.org/norparis/0230.html)
 - [Vikipedija (anglų k.): A Doll's House](https://en.wikipedia.org/wiki/A_Doll%27s_House)

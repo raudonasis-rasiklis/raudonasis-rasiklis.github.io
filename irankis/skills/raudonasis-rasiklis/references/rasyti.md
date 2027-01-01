@@ -8,7 +8,7 @@ Rašinys yra pavyzdys mokytis. Pasakyk tai vieną kartą vienu sakiniu ir daugia
 
 ## Eiga
 
-1. **Tekstas.** Perskaityk pateiktą tekstą du kartus: kas vyksta, kas kalba, ar yra ironijos, kas prieštarauja pirmam įspūdžiui, kuo baigiasi. Jei turi tik 2025–2026 m. užduoties pavadinimą, tekstą imk iš PDF, į kurį veda `uzduotys.md`. Be teksto nerašyk: juo nesiremiantis rašinys vertinamas nuliu.
+1. **Tekstas.** Perskaityk pateiktą tekstą du kartus: kas vyksta, kas kalba, ar yra ironijos, kas prieštarauja pirmam įspūdžiui, kuo baigiasi. Jei turi tik 2025–2026 m. užduoties pavadinimą, tekstą imk iš PDF, į kurį veda `uzduotys.md`. Egzamino užduočiai be teksto nerašyk: juo nesiremiantis rašinys vertinamas nuliu. Laisvai temai – žr. „Nėra pateikto teksto“.
 2. **Klausimas.** Išskaidyk į sąvokas ir atskirk jas nuo gretimų. Suformuluok tezę, su kuria galima pagrįstai nesutikti.
 3. **Medžiaga.** Kontekstui ar kultūrinei patirčiai pirma rinkis kūrinį, kurio laisvą tekstą turime (`rask`, `biblioteka`): ten gali surasti epizodą ir jį pacituoti. Konspektas (`konspektas`) padeda pasirinkti, tada epizodą susirask tekste. Saugomam kūriniui reikia atidaryto šaltinio (`rask` duoda nuorodas). Ko nepatvirtini, to nerašyk.
 4. **Juodraštis.** 4 pastraipos pagal 6 skyrių. Pirma penkių eilučių planas iš `geras-rasinys.md`, tada tekstas. Interpretuodamas dėstyme būtinai panaudok kontekstą, kurio pateiktame tekste nėra, ir pasakyk, ką jis paaiškina. Parašymo vieta ir metai – ne kontekstas.
@@ -28,6 +28,10 @@ Klausimas: „Ar žmogus gali būti laisvas, kol gyvena pagal kitų lūkesčius?
 > [T] Kol svetimą lūkestį žmogus laiko savo noru, jis nelaisvas, net jei niekas jo neverčia. [P] Henriko Ibseno dramos „Lėlių namai“ veikėja Nora slapta pasiskolina pinigų vyro gyvybei gelbėti, tačiau savo žygį slepia ir toliau vaidina nerūpestingą žmonelę. [R] Ji bijo ne tik skolos: savarankiška žmona sugriautų vaidmenis, kuriais laikosi jų santuoka. [K] Tokius vaidmenis palaikė ir įstatymas – teisę pačiai tvarkyti savo uždarbį ištekėjusi norvegė gavo tik 1888 metais, praėjus devyneriems metams po pjesės pasirodymo. [R] Vadinasi, Noros paklusnumas yra išmoktas, o išmoktą nelaisvę sunkiausia pastebėti pačiam. [P] Ją atveria Torvaldo prisipažinimas, kad dėl mylimo žmogaus vyras garbės neaukotų. [R] Nora pati dėl jo rizikavo viskuo, todėl šiame sakinyje išgirsta, kad iš jos tikėtasi aukos, kurios ji niekada nebūtų sulaukusi. [G] Galima pagrįstai priekaištauti, kad už jos laisvę sumoka palikti vaikai. [G] Vis dėlto Nora pripažįsta, kad vaikai buvo jos lėlės, taigi likdama ji perduotų jiems tą patį vaidmenį. [I] Laisvė čia prasideda dar prieš užsiveriant durims: tada, kai žmogus paklausia, kieno norus iki šiol vykdė.
 
 Du įrodymai, po kiekvieno – kodėl. Kontekstas paaiškina paklusnumą, prieštaravimas patikslina atsakymą. Žymos tik mokymuisi: rašinyje jų nerašyk. Šios pastraipos nekopijuok, imk sandarą.
+
+**Visas rašinys.** Gera pastraipa dar negelbsti, jei dalys nesusijusios. Prieš atiduodamas užsirašyk lentelę: įžangos teiginys → kuris I pastraipos sakinys jį įrodo → kuris II pastraipos. Tikras pavyzdys: įžanga žadėjo, kad ir Noros, ir Gretos šeimos moterį vertina, kol ji naudinga. Gretai tai tiko, o Torvaldas apie Noros naudą nė nežinojo, tad pusė tezės liko neįrodyta. Keisk tezę taip, kad ją įrodytų abu kūriniai, arba pasakyk, kuo jie skiriasi.
+
+**Nėra pateikto teksto.** Mokinys davė tik temą ir savo kūrinius – parašyk, bet pirma vienu sakiniu įspėk: egzamine probleminis rašinys, kuris nesiremia užduotyje pateiktu tekstu, vertinamas 0, todėl vieną pastraipą reikės skirti jam.
 
 **Prašo tik pastraipos.** Be klausimo argumento nėra. Nėra klausimo – pasirink vieną pagal kūrinį, parašyk jį virš pastraipos ir įrodinėk būtent jį.
 

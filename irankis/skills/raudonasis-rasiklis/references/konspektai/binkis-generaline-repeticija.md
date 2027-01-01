@@ -1,8 +1,8 @@
 ---
 autorius: "Kazys Binkis"
 kurinys: "Generalinė repeticija"
-pagrindas: šaltiniai
-parengta: 2026-12-31
+pagrindas: tekstas
+parengta: 2027-01-01
 ---
 
 # Kazys Binkis. „Generalinė repeticija“
@@ -20,19 +20,21 @@ Pjesė apie pjesę: teatre vyksta paskutinė repeticija, o scenoje – mažo žm
 ## Siužetas
 
 - **Prologas.** Teatro direktorius, režisierius ir Autorius ginčijasi dėl pjesės. Autoriui ji – ne prasimanymas, o jo gyvenimas.
-- **1 paveikslas.** Pašto tarnautojas Zajončekas gyvena ramiai su žmona Nendrele ir dukrele Pupa. Ateina šaukimas į kariuomenę.
-- **2 paveikslas.** Gatvė džiūgauja: karą sveikina demonstracijos, ponai, gražuolės. Tik invalidas primena, kas laukia.
+- **1 paveikslas.** Pašto tarnautojas Zajončekas gyvena ramiai su žmona Nendrele ir devynmete dukrele Pupa. Ateina šaukimas į kariuomenę.
+- **2 paveikslas.** Tie patys namai. Žmona ir dukra per radiją klausosi, kaip minia sveikina karą, pro vartelius eina eisena, ponai renka aukas karo našlėms. Tik invalidas medine koja primena, kas laukia.
 - **3 paveikslas.** Frontas, iš dangaus krinta lapeliai.
 - **4 paveikslas.** Zajončekas užmuša priešą ir iš dokumentų sužino, kad tai Vilis Hešenas – toks pat pašto tarnautojas, turintis tokią pat šeimą. Sušunka, kad gana žudynių, ir pabėga.
-- **5 paveikslas.** Namai subombarduoti, dukra žuvusi, žmona išprotėjusi.
-- **6 paveikslas.** Autoriui siūloma pjesę perrašyti taip, kad ji šlovintų karą. Jis atsisako ir nusišauna. Repeticija baigta.
+- **5 paveikslas.** Namai subombarduoti, Pupa žuvusi. Nendrelė vyro nepažįsta ir kalba taip, lyg dukra būtų gyva.
+- **6 paveikslas.** Emigrantų kambarys uosto viešbutyje. Nendrelė sunkiai serga, vaistų nėra. Ponia, ginklų pirklio žmona, siūlo paramą, jei pjesė bus pakeista taip, kad nekenktų „karo menui“. Abu atsisako. Nendrelė paprašo parduoti Pupos suknelę.
+- **Pabaiga.** Į repeticiją ateina Autorius: Nendrelė jau mirė. Jis rodo aktoriui, kaip suvaidinti finalą, ir iš tikrųjų nusišauna. Direktorius džiaugiasi neregėtu anonsu: spektaklis rytoj vyks.
 
 ## Veikėjai
 
 - **Zajončekas.** Mažas, švelnus žmogus. Didvyriu būti nenori, nori grįžti namo.
 - **Nendrelė ir Pupa.** Trapūs namai, kuriuos karas sunaikina pirmus.
 - **Vilis Hešenas.** Priešas, kuris pasirodo esąs antrininkas.
-- **Autorius.** Menininkas, nesutinkantis meluoti.
+- **Autorius.** Tas pats Zajončekas po visko: menininkas, nesutinkantis meluoti.
+- **Ponia su ašara balse ir Don Alfonsas II.** Labdaringi žodžiai, už kurių stovi ginklų pirklys.
 - **Direktorius, režisierius, minia, ponai.** Tie, kam karas – reginys ar pelnas.
 
 ## Temos ir problemos
@@ -52,7 +54,7 @@ Pjesė apie pjesę: teatre vyksta paskutinė repeticija, o scenoje – mažo žm
 ## Raiška
 
 - Teatras teatre: siena tarp scenos ir gyvenimo griūva.
-- Groteskas: džiaugsmingas paradas greta invalido.
+- Groteskas: džiaugsminga eisena greta invalido, mirtis – kaip geras „anonsas“.
 - Montažas: trumpi, kontrastingi paveikslai.
 - Antrininko motyvas: Zajončekas ir Hešenas.
 - Mažybiniai, žaismingi vardai (Nendrelė, Pupa) didina netekties skausmą.
@@ -67,10 +69,11 @@ Pjesė apie pjesę: teatre vyksta paskutinė repeticija, o scenoje – mažo žm
 
 ## Nepatikrinta
 
-- Pjesės neskaitėme ištisai: siužetas – pagal epaveldas.lt teksto santrauką ir J. Kiznio recenziją. Šaltiniai skiriasi dėl Nendrelės: tekste ji išprotėja, recenzijoje minima ir jos mirtis.
+- Tekstas – 1965 m. leidimo skaitmeninė versija. Su kitais leidimais nelyginome.
 
 ## Šaltiniai
 
+- [Visas pjesės tekstas](../../tekstai/proza/binkis-generaline-repeticija.md)
 - [Pjesės tekstas, epaveldas.lt](https://www.epaveldas.lt/static/lnb-bucket/C1B0002915723/doc/0006-C35E81BB72ABDFC98DD8533CB97E5E4B.txt)
 - [Kostas Ostrauskas. „Kazys Binkis. Literatūrinis portretas“](http://www.tekstai.lt/literaturiniai-sajudziai/202-keturi-vejai/1546-kostas-ostrauskas-kazys-binkis-literaturinis-portretas)
 - [J. Kiznis. Spektaklio Hanau recenzija, „Aidai“](https://aidai.eu/index.php?Itemid=135&id=1041%3Ali&option=com_content&view=article)

@@ -1,8 +1,8 @@
 ---
 autorius: "Juozas Tumas-Vaižgantas"
 kurinys: "Nebylys"
-pagrindas: šaltiniai
-parengta: 2026-12-31
+pagrindas: tekstas
+parengta: 2027-01-01
 ---
 
 # Juozas Tumas-Vaižgantas. „Nebylys“
@@ -18,17 +18,19 @@ Tamsi 1930 m. apysaka apie draugystę, aistrą ir nusikaltimą. Jonas Butkys pam
 
 ## Siužetas
 
-1. **Įrėminimas.** Pas mirštantį nebylį elgetą pakviečiamas kunigas. Tas, kurį visi laikė nebyliu, prabyla ir atlieka išpažintį.
+1. **Įrėminimas.** Pas mirštantį nebylį elgetą pakviečiamas kunigas, pats pasakotojas. Tas, kurį visi laikė nebyliu, sušnibžda išpažintį. Visą istoriją pasakotojas vėliau išgirsta iš giminaičių.
 2. **Draugystė.** Puzionių kaime kartu užauga Jonas Butkys ir Kazys Šnerva. Kazys – dažnas svečias pas Jono motiną, pribuvėją Apoloniją, visų vadinamą Dėdiene. Ji jam – moters idealas.
-3. **Vedybos.** Kazys veda Anelę Kepalaitę, panašią į Dėdienę. Anelę traukia ir prie Jono, Joną – prie jos.
-4. **Kova su savimi.** Jonas tiki, kad jį valdo velnias. Senasis kunigas Norkus pataria jausmą nuslopinti.
-5. **Velykų naktis.** Kol kiti švenčia, Jonas ir Anelė pasiduoda aistrai. Anelę apima siaubas ir gėda.
-6. **Nusikaltimas ir tyla.** Jonas geležiniu daiktu užmuša Kazį. Paskui nutyla trisdešimčiai metų ir tik prieš mirtį išsako kaltę.
+3. **Vedybos.** Kazys veda Anelę Kepelaitę, panašią į Dėdienę. Ją traukia ir prie Jono, Joną – prie jos.
+4. **Kova su savimi.** Jonas tiki, kad jį valdo velnias. Senajam kunigui Norkui jis pasižada į Anelę nežiūrėti ir visą gavėnią laikosi.
+5. **Velykų rytas.** Kol visi per Prisikėlimą bažnyčioje, Jonas ir Anelė pasiduoda aistrai. Ji pasibaisėja savimi ir nori nusižudyti.
+6. **Prisipažinimas.** Anelė pati viską pasako Kaziui. Jis prisiekia atkeršyti, ji suserga nervine karštine.
+7. **Pempynė.** Turgaus dieną Kazys kviečiasi Joną pasivažinėti ir pasuka į pelkę, kur juodu kadaise draugavo. Vežime guli geležis. Jonas pamato Kazį prie jos pasilenkusį, pamano, kad šis muš, pagriebia pirmas ir užmuša draugą.
+8. **Bausmė.** Jonas nuteisiamas katorgai Sibire iki gyvos galvos. Dėdienę ištinka mirtinas smūgis. Anelė pameta protą, nustoja kalbėti ir valgyti. Jonas tyli trisdešimt metų, iki mirties valandos.
 
 ## Veikėjai
 
 - **Jonas Butkys.** Švelnus, jautrus, motinos numylėtinis. Užgniaužtas jausmas jame virsta smurtu.
-- **Kazys Šnerva.** Doras, darbštus, pasitikintis. Draugo išdavystės nenujaučia.
+- **Kazys Šnerva.** Doras, darbštus, pasitikintis. Iš Anelės lūpų sužinojęs tiesą, prisiekia atkeršyti.
 - **Anelė.** Tarp pareigos ir traukos, ji nėra tik gundytoja.
 - **Dėdienė (Apolonija Butkienė).** Šviesiausias kaimo žmogus, abiejų vyrų meilės matas.
 - **Kunigas Norkus.** Geranoriškas, bet jo patarimas neišgelbsti.
@@ -39,6 +41,7 @@ Tamsi 1930 m. apysaka apie draugystę, aistrą ir nusikaltimą. Jonas Butkys pam
 - **Pavydas ir draugystė.**
 - **Kaltė ir atgaila.** Tylėjimas – savo paties paskirta bausmė.
 - **Nutylėjimo pavojus.** Neišsakytas jausmas sprogsta.
+- **Kaltės pasekmės aplinkiniams.** Kartu su Kaziu sunaikinama ir motina, ir Anelė.
 
 ## Kaip skaito kiti
 
@@ -51,7 +54,8 @@ Tamsi 1930 m. apysaka apie draugystę, aistrą ir nusikaltimą. Jonas Butkys pam
 - Kaimo idilė pamažu tamsėja: iš pradžių šviesu ir jauku, vėliau – siaubas.
 - Išpažinties rėmas: skaitytojas nuo pradžių žino, kad tyla kažką slepia.
 - Velykos, prisikėlimo šventė, tampa nuopuolio naktimi.
-- Velnio vaizdinys – ir kaimo tikėjimas, ir vidinės jėgos vardas.
+- Pempės: vaikystės draugystės vieta ir nužudymo vieta ta pati. Jų balsai Kazį atitraukia lemiamą akimirką.
+- Velnio vaizdinys – ir kaimo tikėjimas, ir vidinės jėgos vardas. Paskutinis sakinys jį paneigia: „Kartais ir be velnio velniškai padaroma.“
 
 ## Rašiniui
 
@@ -63,11 +67,12 @@ Tamsi 1930 m. apysaka apie draugystę, aistrą ir nusikaltimą. Jonas Butkys pam
 
 ## Nepatikrinta
 
-- Visos apysakos neskaitėme. Pradžia ir vidurys – pagal epaveldas.lt leidinio santrauką, nužudymas ir atgaila – pagal straipsnius. Ką po nusikaltimo daro Anelė, šaltiniuose nenurodyta.
-- Merginos pavardė šaltiniuose rašoma Kepalaitė, Kepelaitė, Kepelė.
+- Ar Kazys iš tiesų ketino smogti, tekstas nepasako: matome tik Jono spėjimą.
+- Anelės mergautinė pavardė šaltiniuose rašoma įvairiai: Kepalaitė, Kepelaitė. Tekste jos šeima – Kepelės.
 
 ## Šaltiniai
 
+- [Visas „Nebylio“ tekstas](../tekstai/proza/vaizgantas-nebylys.md)
 - [„Nebylys“, epaveldas.lt](https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf)
 - [Gintaras Bleizgys. „Vaižganto kūryba psichoanalitiniu požiūriu“, „Metai“](https://zurnalasmetai.lt/?p=12395)
 - [Kęstutis Nastopka. „Pavydas pagal Greimą ir Vaižgantą“ (santrauka)](https://www.lituanistika.lt/content/23399)

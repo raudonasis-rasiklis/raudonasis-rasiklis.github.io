@@ -225,7 +225,9 @@
   "file": "tekstai/poezija/neris-eilerasciai.md",
   "autorius": "Salomėja Nėris",
   "kurinys": "Eilėraščiai iš rinkinių „Anksti rytą“, „Pėdos smėly“, „Diemedžiu žydėsiu“ (107)",
-  "atitinka": ["pasirinkti eilėraščiai"],
+  "atitinka": [
+   "pasirinkti eilėraščiai"
+  ],
   "saltiniai": [
    "https://lt.wikisource.org/wiki/Kategorija:Nėris_Salomėja"
   ],
@@ -299,5 +301,31 @@
   ],
   "zodziu": 3995,
   "pastaba": "24 kūriniai, vertėjai nurodyti faile; 1 be tarpų tarp strofų"
+ },
+ {
+  "file": "tekstai/proza/vaizgantas-nebylys.md",
+  "autorius": "Juozas Tumas-Vaižgantas",
+  "kurinys": "Nebylys",
+  "atitinka": [
+   "Nebylys"
+  ],
+  "saltiniai": [
+   "https://www.epaveldas.lt/static/lnb-bucket/C1B0003198051/doc/0005-DBA7E84DBFB2127CE7857B26410163D0.pdf"
+  ],
+  "zodziu": 19960,
+  "pastaba": "ePaveldo skaitmeninė versija, 1995 m. leidimas"
+ },
+ {
+  "file": "tekstai/proza/binkis-generaline-repeticija.md",
+  "autorius": "Kazys Binkis",
+  "kurinys": "Generalinė repeticija",
+  "atitinka": [
+   "Generalinė repeticija"
+  ],
+  "saltiniai": [
+   "https://www.epaveldas.lt/static/lnb-bucket/C1B0002915723/doc/0006-C35E81BB72ABDFC98DD8533CB97E5E4B.txt"
+  ],
+  "zodziu": 10802,
+  "pastaba": "ePaveldo skaitmeninė versija, 1965 m. leidimas"
  }
 ]

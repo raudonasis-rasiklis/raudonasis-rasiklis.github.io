@@ -19,7 +19,7 @@ Visi kūriniai, kuriuos lietuvių kalbos ir literatūros valstybinio brandos egz
 - **[ATSISIUSTI/](ATSISIUSTI/)** – „Raudonasis rašiklis“, Claude įrankis: įvertina tavo rašinį ir paaiškina klaidas, treniruoja kalbėjimo dalį, parašo pavyzdinį, patikrina citatas, randa kūrinius
 - **[LEGAL.md](LEGAL.md)** – naudojimo sąlygos: kas nemokamai, kas moka
 
-Kol kas (2026-12-31): 129 programos įrašų, iš jų 103 su bent viena nuoroda skaityti, žiūrėti ar klausytis. Prie kiekvieno yra nuoroda į patikimą šaltinį apie autorių. Aplanke `tekstai/` – 22 failai, apie 296 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
+Kol kas (2027-01-01): 129 programos įrašų, iš jų 103 su bent viena nuoroda skaityti, žiūrėti ar klausytis. Prie kiekvieno yra nuoroda į patikimą šaltinį apie autorių. Aplanke `tekstai/` – 24 failai, apie 327 tūkst. žodžių. Dar pridėta 111 kūrinių iš 9–10 klasių programos.
 
 ## Kas privaloma
 
@@ -52,7 +52,7 @@ Seni „36 privalomų autorių“ sąrašai internete aprašo ankstesnę program
 - Vertimas saugomas atskirai, pagal vertėjo mirties metus.
 - GitHub serveriai yra JAV, kur galioja kiti terminai. Todėl B. Sruogos „Dievų miškas“ ir „Milžino paunksmė“ Lietuvoje laisvi, bet čia yra tik nuorodos.
 - Saugomų kūrinių tekstų čia nėra. Yra nuorodos į [antologija.lt](http://antologija.lt/), mokinių e. biblioteką ir [ibiblioteka.lt](https://ibiblioteka.lt/) (reikia skaitytojo pažymėjimo). Kai kuriems kūriniams yra LRT spektaklių ir skaitymų įrašai. Kur nuorodos nėra, teisėto atviro šaltinio kol kas nerasta: eik į biblioteką.
-- Stulpelyje „Apie autorių ir kūrinį“ – straipsniai nemokamoje [Visuotinėje lietuvių enciklopedijoje](https://www.vle.lt/) (V. G. Zėbaldui – Vikipedijoje, nes VLE straipsnio nerasta). Visi 129 III–IV klasių programos kūriniai turi ir mūsų pačių konspektą ([konspektai/](konspektai/)): 22 parašyti iš teksto, 107 – pagal kitus šaltinius. Kiekvieno gale parašyta, kas nepatikrinta. Kūrinio jis nepakeičia.
+- Stulpelyje „Apie autorių ir kūrinį“ – straipsniai nemokamoje [Visuotinėje lietuvių enciklopedijoje](https://www.vle.lt/) (V. G. Zėbaldui – Vikipedijoje, nes VLE straipsnio nerasta). Visi 129 III–IV klasių programos kūriniai turi ir mūsų pačių konspektą ([konspektai/](konspektai/)): 24 parašyti iš teksto, 105 – pagal kitus šaltinius. Kiekvieno gale parašyta, kas nepatikrinta. Kūrinio jis nepakeičia.
 
 Tai ne teisinė konsultacija. Radai klaidą – atidaryk „Issue“.
 

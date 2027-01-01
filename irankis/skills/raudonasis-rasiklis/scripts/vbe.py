@@ -51,6 +51,34 @@ def bauda(kursas, zodziai):
     return next((b for iki, b in ATIMTI if truksta <= iki), None)
 
 
+# ---------------------------------------------------------- konspektas
+def visi_konspektai():
+    """references/konspektai/<raidė>.md: po kelis konspektus faile, kiekvienas prasideda <!-- konspektas: vardas -->."""
+    for p in sorted((ROOT / "references/konspektai").glob("*.md")):
+        d = re.split(r"^<!-- konspektas: ([\w-]+) -->\n", skaityk(p), flags=re.M)
+        for vardas, txt in zip(d[1::2], d[2::2]):
+            def laukas(k):
+                m = re.search(rf'^{k}:\s*"?(.*?)"?\s*$', txt, re.M)
+                return m.group(1) if m else ""
+            yield {"vardas": vardas, "failas": p.relative_to(ROOT).as_posix(), "tekstas": txt.strip(),
+                   **{k: laukas(k) for k in ("autorius", "kurinys", "tinka_ir")}}
+
+
+def konspektas(a):
+    visi, q = list(visi_konspektai()), a.uzklausa.strip()
+    zodziai = re.findall(r"\w+", paprastai(q))
+    rasta = [k for k in visi if k["vardas"] == q.removesuffix(".md")] or [k for k in visi if zodziai and all(
+        z in paprastai(" ".join((k["vardas"], k["autorius"], k["kurinys"], k["tinka_ir"]))) for z in zodziai)]
+    if len(rasta) == 1:
+        print(f"[{rasta[0]['failas']}]\n{rasta[0]['tekstas']}")
+    elif rasta:
+        print("Tinka keli:")
+        for k in rasta:
+            print(f"- {k['vardas']}: {k['autorius']}. {k['kurinys']}")
+    else:
+        print("Tokio konspekto nėra. Kūrinį ir nuorodas rodo komanda rask.")
+
+
 # ---------------------------------------------------------------- rask
 def rask(a):
     irasai = [dict(r, _programa=True) for v in ("lietuviu_autoriai", "pasaulio_autoriai") for r in duomenys(v)]
@@ -68,10 +96,8 @@ def rask(a):
         return
     prieiga, tekstai, saltiniai = duomenys("prieiga"), duomenys("tekstai"), duomenys("saltiniai")
     konspektai = collections.defaultdict(list)
-    for p in sorted((ROOT / "references/konspektai").glob("*.md")):
-        m = re.search(r'^autorius:\s*"?(.*?)"?\s*$', p.read_text(encoding="utf-8"), re.M)
-        if m:
-            konspektai[m.group(1)].append(p.relative_to(ROOT).as_posix())
+    for k in visi_konspektai():
+        konspektai[k["autorius"]].append(k)
     rodyta = set()
     for r in rasta:
         kl = r["klase"]
@@ -96,7 +122,7 @@ def rask(a):
             if t["autorius"] == r["autorius"]:
                 print(f"- Visas laisvas tekstas čia: {t['file']} („{t['kurinys']}“)")
         for k in konspektai.get(r["autorius"], []):
-            print(f"- Konspektas: {k}")
+            print(f"- Konspektas „{k['kurinys']}“: python3 scripts/vbe.py konspektas {k['vardas']}")
         for s in saltiniai:
             if s["autorius"] == r["autorius"]:
                 print(f"- Apie autorių: {s['url']}")
@@ -465,6 +491,9 @@ def main():
     q.add_argument("uzklausa", nargs="?", default="")
     q.add_argument("--privalomi", choices="AB")
     q.set_defaults(f=rask)
+    q = s.add_parser("konspektas")
+    q.add_argument("uzklausa")
+    q.set_defaults(f=konspektas)
     q = s.add_parser("tekstas")
     q.add_argument("pavadinimas")
     q.add_argument("--visi", action="store_true")

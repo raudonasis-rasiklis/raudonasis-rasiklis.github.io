@@ -1,6 +1,7 @@
 ---
 autorius: "Antanas Baranauskas"
 kurinys: "Anykščių šilelis"
+tinka_ir: "Anykščių šilelis (ištrauka)"
 pagrindas: tekstas
 parengta: 2026-12-30
 ---

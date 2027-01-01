@@ -1,6 +1,7 @@
 ---
 autorius: "Danutė Kalinauskaitė"
 kurinys: "Niekada nežinai (pasirinkti apsakymai)"
+tinka_ir: "pasirinktas apsakymas"
 pagrindas: šaltiniai
 parengta: 2026-12-30
 ---

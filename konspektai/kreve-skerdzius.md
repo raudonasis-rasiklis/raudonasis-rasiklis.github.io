@@ -14,7 +14,7 @@ Pagirių sodžiaus skerdžius (vyriausiasis piemuo) Lapinas ir senoji Grainio li
 ## Kontekstas
 
 - Krėvė (1882–1954) rašė apie gimtąją Dzūkiją. Tekste girdėti jos žmonių kalba, pasakos ir tikėjimai.
-- Kūrinys priklauso apsakymų rinkiniui „Šiaudinėj pastogėj“.
+- Pirmą kartą išspausdintas 1915 m. leidinyje „Pirmasis baras“, vėliau įdėtas į apsakymų rinkinį „Šiaudinėj pastogėj“.
 
 ## Siužetas
 

@@ -1,6 +1,7 @@
 ---
 autorius: "Kristijonas Donelaitis"
 kurinys: "Metai"
+tinka_ir: "Metai (ištrauka)"
 pagrindas: tekstas
 parengta: 2026-12-31
 ---

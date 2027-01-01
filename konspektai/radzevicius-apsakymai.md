@@ -1,6 +1,7 @@
 ---
 autorius: "Bronius Radzevičius"
 kurinys: "pasirinkti apsakymai"
+tinka_ir: "pasirinktas apsakymas"
 pagrindas: šaltiniai
 parengta: 2026-12-31
 ---

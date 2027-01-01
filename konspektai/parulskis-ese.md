@@ -1,6 +1,7 @@
 ---
 autorius: "Sigitas Parulskis"
 kurinys: "pasirinktos esė"
+tinka_ir: "Nuogi drabužiai"
 pagrindas: šaltiniai
 parengta: 2026-12-31
 ---

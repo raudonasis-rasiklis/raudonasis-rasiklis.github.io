@@ -19,7 +19,7 @@ Viskas čia paimta iš atviros repozitorijos https://github.com/raudonasis-rasik
 | Kalbėjimo dalis: treniruotė, monologas, vertinimas | `references/kalbejimas.md` |
 | Egzamino datos, trukmė, taškai, kurie kriterijai galioja | `references/egzaminas.md` |
 | Kūrinys, autorius, kas privaloma, kur skaityti | `python3 scripts/vbe.py rask "Škėma"` |
-| Konspektas, pasiruošimas kūriniui | `references/konspektai/`; jei ten nėra – kūrinio tekstas arba nuorodos iš `rask` |
+| Konspektas, pasiruošimas kūriniui | `python3 scripts/vbe.py konspektas "Škėma"`. Be komandos – `references/konspektai/<pirma pavardės raidė>.md`, ieškok eilutės „<!-- konspektas:“. Jei nėra – kūrinio tekstas arba nuorodos iš `rask` |
 | Egzamino užduotis treniruotei | `references/uzduotys.md` |
 
 Komandas leisk iš šio skill aplanko. Jei kodo paleisti negali, tą patį padaryk pats ir pasakyk, kad žodžių skaičius apytikslis, o citatos lygintos be skripto.
@@ -55,6 +55,7 @@ Pasakė tipą – jo ir laikykis. Nepasakė – spręsk iš užduoties: aspektas
 ```bash
 python3 scripts/vbe.py rask "Balta drobulė"        # statusas, teisės, nuorodos, konspektas, tekstas
 python3 scripts/vbe.py rask --privalomi B          # privalomi kurso kūriniai
+python3 scripts/vbe.py konspektas "Balta drobulė"  # mūsų konspektas; tinka keli – parodo sąrašą
 python3 scripts/vbe.py tekstas "Užmigo žemė"       # laisvas eilėraštis ar skyrius; jei tokio nėra – kuriuose kūriniuose yra šis žodis
 python3 scripts/vbe.py tikrink rasinys.txt --kursas A                       # apimtis, įtartinos vietos, klišės
 python3 scripts/vbe.py citatos rasinys.txt --tekstas uzduotis.txt --tekstai # citatos žodis po žodžio
